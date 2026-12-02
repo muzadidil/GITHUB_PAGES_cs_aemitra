@@ -53,7 +53,13 @@ Menu `...` di kanan atas: **Unduh cadangan** (JSON), **Impor dari berkas**, dan
 
 ## Menyambungkan Firestore (sekali saja)
 
-Selama `js/firebase-config.js` masih kosong, situs berjalan baca-saja memakai
+**Status:** sudah dilakukan pada 2 Desember 2026. Project Firebase `cs-aemitra`
+(Firestore edisi Standard di `asia-southeast2`/Jakarta) dibuat di akun
+`aemitra.id@gmail.com`, aturannya sudah dipublikasikan, dan config-nya sudah
+ada di `js/firebase-config.js`. Langkah di bawah dipertahankan untuk membuat
+ulang bila perlu.
+
+Kalau `js/firebase-config.js` dikosongkan, situs berjalan baca-saja memakai
 `data/jawaban.json`. Supaya perubahan tersimpan dan terlihat di semua komputer:
 
 1. Buka <https://console.firebase.google.com>, **Create a project**, beri nama
