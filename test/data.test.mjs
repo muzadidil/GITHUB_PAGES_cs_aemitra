@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { MODE, RESERVED, buatIndeks, render, tokenTakDikenal } from "../js/expand.js";
+import { MODE, RESERVED, buatIndeks, periksaJawaban, render, tokenTakDikenal } from "../js/expand.js";
 
 const data = JSON.parse(readFileSync(new URL("../data/jawaban.json", import.meta.url), "utf8"));
 const indeks = buatIndeks(data);
@@ -54,5 +54,12 @@ test("hasil salin: tanpa token tersisa, OtomaX satu baris", () => {
       assert.ok(!/\{[^{}]*\}/.test(hasil), `${d.key}/${mode}: token tersisa -> ${hasil.match(/\{[^{}]*\}/)}`);
       if (mode === MODE.OTOMAX) assert.ok(!/[\r\n]/.test(hasil), `${d.key}: hasil OtomaX berisi baris baru`);
     }
+  }
+});
+
+test("tidak ada jawaban yang bermasalah menurut periksaJawaban (yang dipakai tab Tabel)", () => {
+  for (const d of data) {
+    const { galat, peringatan } = periksaJawaban(d, data);
+    assert.deepEqual([galat, peringatan], [[], []], d.key);
   }
 });

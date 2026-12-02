@@ -1,4 +1,4 @@
-import { MODE, RESERVED, buatIndeks, drafSatuBaris, render as susun, rujukanKe, teksMode, tokenTakDikenal } from "./expand.js";
+import { MODE, buatIndeks, drafSatuBaris, periksaJawaban, render as susun, rujukanKe, teksMode } from "./expand.js";
 import { cari, daftarKategori } from "./search.js";
 import { bersihkan, bukaStore } from "./store.js";
 
@@ -10,7 +10,10 @@ const el = {
   berkas: $("#berkas"), dlg: $("#dlg"), form: $("#form"), galat: $("#galat"), pvTg: $("#pv-tg"), pvOx: $("#pv-ox"),
   hitung: $("#hitung"), btnHapus: $("#btn-hapus"), btnSimpan: $("#btn-simpan"), btnDraf: $("#btn-draf"),
   dlgJudul: $("#dlg-judul"), dlKategori: $("#dl-kategori"),
+  tabel: $("#tabel"), tabelIsi: $("#tabel-isi"), tabelRingkas: $("#tabel-ringkas"), tabJumlah: $("#tab-jumlah"),
 };
+const PLACEHOLDER_SALIN = el.q.placeholder;
+const PLACEHOLDER_TABEL = "Saring tabel: ketik singkatan, kode lama, atau kata dari isinya";
 
 const LABEL = { [MODE.TG]: "Telegram/WhatsApp", [MODE.OTOMAX]: "OtomaX" };
 const CATATAN = {
@@ -22,6 +25,10 @@ const state = {
   items: [], indeks: new Map(), store: null, status: {},
   mode: localStorage.getItem("csaemitra.mode") === MODE.OTOMAX ? MODE.OTOMAX : MODE.TG,
   kueri: "", kategori: null, aktif: 0, tampil: [], edit: null,
+  tab: location.hash === "#tabel" ? "tabel" : "salin",
+  masalah: new Map(),                       // key -> { galat, peringatan }, hanya jawaban yang bermasalah
+  urut: { kolom: null, arah: 1 },           // urutan kolom di tab Tabel (null = urutan bawaan)
+  penuh: false, cekMasalah: false, buka: new Set(),
 };
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -104,6 +111,11 @@ function kartuHtml(it, idx) {
 function gambarDaftar() {
   state.tampil = hitungTampil();
   state.aktif = Math.max(0, Math.min(state.aktif, state.tampil.length - 1));
+  if (state.tab === "tabel") gambarTabel();
+  else gambarKartu();
+}
+
+function gambarKartu() {
   if (!state.items.length && !state.status.mode) {
     el.daftar.innerHTML = `<p class="kosong">Memuat jawaban&hellip;</p>`;
     return;
@@ -125,6 +137,112 @@ function gambarDaftar() {
     keluar += kartuHtml(it, idx);
   });
   el.daftar.innerHTML = keluar;
+}
+
+/* ---------- tab Tabel: semua jawaban untuk diperiksa ---------- */
+
+const KOLOM = {
+  urut: (a, b) => a.urut - b.urut,
+  key: (a, b) => a.key.localeCompare(b.key),
+  kategori: (a, b) => katDari(a).localeCompare(katDari(b)) || a.urut - b.urut,
+  panjang: (a, b) => a.otomax.length - b.otomax.length,
+};
+const KEPALA = [
+  ["urut", "#", "c-no"], ["key", "Singkatan", "c-key"], [null, "Kode lama", "c-alias"], [null, "Keterangan", "c-ket"],
+  ["kategori", "Kategori", "c-kat"], [null, "Telegram / WhatsApp", "c-tg"], [null, "OtomaX (satu baris)", "c-ox"],
+  ["panjang", "Panjang", "c-pjg"], [null, "Cek", "c-cek"], [null, "", "c-aksi"],
+];
+
+// Teks apa adanya (baris kosong dipertahankan) dengan {token} diberi tanda.
+const teksPenuh = (teks) => esc(teks).replace(/\{([^{}]*)\}/g, (_, n) => `<span class="tok">${n}</span>`);
+
+function hitungMasalah() {
+  state.masalah = new Map();
+  for (const it of state.items) {
+    const { galat, peringatan } = periksaJawaban(it, state.items);
+    if (galat.length || peringatan.length) state.masalah.set(it.key, { galat, peringatan });
+  }
+}
+
+function tampilTabel() {
+  let daftar = hitungTampil();
+  if (state.cekMasalah) daftar = daftar.filter((it) => state.masalah.has(it.key));
+  if (state.urut.kolom) {
+    const f = KOLOM[state.urut.kolom];
+    daftar = [...daftar].sort((a, b) => f(a, b) * state.urut.arah);
+  }
+  return daftar;
+}
+
+function barisTabel(it) {
+  const m = state.masalah.get(it.key);
+  const nGalat = m ? m.galat.length : 0;
+  const nCek = m ? m.peringatan.length : 0;
+  const cek = nGalat ? `<span class="lencana galat">Galat ${nGalat}</span>`
+    : nCek ? `<span class="lencana cek">Cek ${nCek}</span>` : `<span class="lencana ok">OK</span>`;
+  const buka = state.buka.has(it.key);
+  const ubah = bisaUbah() ? `<button type="button" class="ubah" data-aksi="ubah" aria-label="Ubah ${esc(it.key)}">Ubah</button>` : "";
+  const baris = `<tr class="baris-j${buka ? " buka" : ""}" data-key="${esc(it.key)}" tabindex="0" aria-expanded="${buka}">
+    <td class="no">${it.urut}</td>
+    <td><code class="kunci">${esc(it.key)}</code></td>
+    <td class="alias">${(it.alias || []).map(esc).join(", ")}</td>
+    <td>${esc(it.judul || "")}</td>
+    <td class="kat-teks">${esc(katDari(it))}</td>
+    <td><div class="teks tg">${teksPenuh(it.tg)}</div></td>
+    <td><div class="teks ox">${teksPenuh(it.otomax)}</div></td>
+    <td class="pjg">TG ${it.tg.length}<br>OX ${it.otomax.length}</td>
+    <td>${cek}</td>
+    <td>${ubah}</td>
+  </tr>`;
+  if (!m) return baris;
+  const daftarMasalah = [...m.galat.map((g) => `<li>${esc(g)}</li>`), ...m.peringatan.map((g) => `<li>${esc(g)}</li>`)].join("");
+  return `${baris}<tr class="baris-masalah${nGalat ? " galat" : ""}"><td></td><td colspan="9"><ul>${daftarMasalah}</ul></td></tr>`;
+}
+
+function gambarTabel() {
+  const nGalat = [...state.masalah.values()].filter((m) => m.galat.length).length;
+  const nCek = state.masalah.size - nGalat;
+  const baris = tampilTabel();
+  el.tabelRingkas.innerHTML = `<b>${baris.length}</b> dari ${state.items.length} jawaban · ` + (state.masalah.size
+    ? `<span class="t-galat">${nGalat} galat</span> · <span class="t-cek">${nCek} perlu dicek</span>`
+    : `<span class="t-ok">semua lolos pemeriksaan ✓</span>`);
+  if (!state.items.length) {
+    el.tabelIsi.innerHTML = `<p class="kosong">${state.status.mode ? "Belum ada jawaban." : "Memuat jawaban&hellip;"}</p>`;
+    return;
+  }
+  const kepala = KEPALA.map(([kolom, label, kelas]) => {
+    if (!kolom) return `<th class="${kelas}">${label}</th>`;
+    const aktif = state.urut.kolom === kolom;
+    const sort = aktif ? (state.urut.arah === 1 ? "ascending" : "descending") : "none";
+    return `<th class="${kelas}" aria-sort="${sort}"><button type="button" class="urut-btn" data-urut="${kolom}">${label}</button></th>`;
+  }).join("");
+  const isi = baris.length
+    ? baris.map(barisTabel).join("")
+    : `<tr><td colspan="10" class="kosong">Tidak ada jawaban yang cocok.</td></tr>`;
+  el.tabelIsi.innerHTML = `<table class="tbl"><thead><tr>${kepala}</tr></thead><tbody>${isi}</tbody></table>`;
+}
+
+function gambarTab() {
+  const n = state.items.length;
+  el.tabJumlah.textContent = n ? String(n) : "";
+  el.tabJumlah.classList.toggle("cek", state.masalah.size > 0);
+  el.tabJumlah.title = state.masalah.size ? `${state.masalah.size} jawaban perlu dicek` : "";
+}
+
+function perbaruiJudul() {
+  document.title = state.tab === "tabel" ? "Tabel · CS Aemitra" : `[${state.mode === MODE.OTOMAX ? "OtomaX" : "TG/WA"}] CS Aemitra`;
+}
+
+function setTab(tab, { simpanHash = true } = {}) {
+  state.tab = tab === "tabel" ? "tabel" : "salin";
+  html.dataset.tab = state.tab;
+  document.querySelectorAll(".tab button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.tab === state.tab)));
+  el.daftar.hidden = state.tab === "tabel";
+  el.tabel.hidden = state.tab !== "tabel";
+  el.q.placeholder = state.tab === "tabel" ? PLACEHOLDER_TABEL : PLACEHOLDER_SALIN;
+  perbaruiJudul();
+  if (simpanHash) history.replaceState(null, "", state.tab === "tabel" ? "#tabel" : location.pathname + location.search);
+  gambarDaftar();
 }
 
 function gambarKategori() {
@@ -179,6 +297,7 @@ function gambarSemua() {
   gambarKategori();
   gambarBanner();
   gambarStatus();
+  gambarTab();
   gambarDaftar();
 }
 
@@ -186,7 +305,7 @@ function setMode(mode) {
   state.mode = mode;
   localStorage.setItem("csaemitra.mode", mode);
   html.dataset.mode = mode;
-  document.title = `[${mode === MODE.OTOMAX ? "OtomaX" : "TG/WA"}] CS Aemitra`;
+  perbaruiJudul();
   el.catatan.textContent = CATATAN[mode];
   document.querySelectorAll(".mode button").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.mode === mode)));
   gambarDaftar();
@@ -215,34 +334,7 @@ function bacaForm() {
   };
 }
 
-function periksa(d) {
-  const galat = [];
-  const peringatan = [];
-  const polaNama = /^[a-z0-9_]+$/;
-  const lain = state.items.filter((i) => i.key !== d.key);
-  const dipakai = (nama) => lain.find((i) => i.key === nama || (i.alias || []).includes(nama));
-
-  if (!d.key) galat.push("Singkatan wajib diisi.");
-  else if (!polaNama.test(d.key)) galat.push("Singkatan hanya boleh huruf kecil a-z, angka, dan garis bawah (_).");
-  else if (RESERVED.includes(d.key)) galat.push(`"${d.key}" dipakai untuk token tanggal, pilih singkatan lain.`);
-  else if (!state.edit && state.indeks.has(d.key)) galat.push(`Singkatan "${d.key}" sudah ada.`);
-
-  for (const a of d.alias) {
-    if (!polaNama.test(a)) galat.push(`Alias "${a}" tidak valid (hanya a-z, angka, garis bawah).`);
-    else if (a === d.key) galat.push(`Alias "${a}" sama dengan singkatan.`);
-    else if (RESERVED.includes(a)) galat.push(`Alias "${a}" dipakai untuk token tanggal.`);
-    else if (dipakai(a)) galat.push(`Alias "${a}" sudah dipakai oleh "${dipakai(a).key}".`);
-  }
-  if (!d.tg.trim()) galat.push("Versi Telegram/WhatsApp masih kosong.");
-  if (!d.otomax) galat.push("Versi OtomaX masih kosong (setiap jawaban perlu dua bentuk).");
-
-  const indeksBaru = buatIndeks([...lain, { ...d, key: d.key || "_baru" }]);
-  for (const [nama, teks] of [["Telegram/WhatsApp", d.tg], ["OtomaX", d.otomax]]) {
-    const tak = tokenTakDikenal(teks, indeksBaru);
-    if (tak.length) peringatan.push(`Versi ${nama}: token tidak dikenal ${tak.map((t) => `{${t}}`).join(", ")} (akan tampil apa adanya).`);
-  }
-  return { galat, peringatan, indeksBaru };
-}
+const periksa = (d) => periksaJawaban(d, state.items, { baru: !state.edit });
 
 function segarkanDialog() {
   const d = bacaForm();
@@ -353,6 +445,8 @@ el.q.addEventListener("input", () => {
 });
 
 el.q.addEventListener("keydown", (e) => {
+  // di tab Tabel kotak cari hanya menyaring; panah dan Enter tidak dipakai
+  if (state.tab === "tabel" && ["ArrowDown", "ArrowUp", "Enter"].includes(e.key)) { e.preventDefault(); return; }
   if (e.key === "ArrowDown") { e.preventDefault(); geserAktif(1); }
   else if (e.key === "ArrowUp") { e.preventDefault(); geserAktif(-1); }
   else if (e.key === "Enter") {
@@ -389,6 +483,49 @@ el.banner.addEventListener("click", (e) => {
   if (e.target.closest('[data-aksi="impor-repo"]')) imporDariRepo();
 });
 
+// tab Salin / Tabel
+document.querySelectorAll(".tab button").forEach((b) => b.addEventListener("click", () => { setTab(b.dataset.tab); fokusCari(); }));
+window.addEventListener("hashchange", () => setTab(location.hash === "#tabel" ? "tabel" : "salin", { simpanHash: false }));
+
+el.tabel.addEventListener("click", (e) => {
+  const urut = e.target.closest("[data-urut]");
+  if (urut) {
+    const kolom = urut.dataset.urut;
+    if (state.urut.kolom !== kolom) state.urut = { kolom, arah: 1 };
+    else if (state.urut.arah === 1) state.urut.arah = -1;
+    else state.urut = { kolom: null, arah: 1 }; // klik ketiga: kembali ke urutan bawaan
+    gambarTabel();
+    return;
+  }
+  const tr = e.target.closest("tr.baris-j");
+  if (!tr) return;
+  const key = tr.dataset.key;
+  if (e.target.closest('[data-aksi="ubah"]')) {
+    bukaDialog(state.items.find((i) => i.key === key));
+    return;
+  }
+  const terbuka = !state.buka.has(key);
+  if (terbuka) state.buka.add(key); else state.buka.delete(key);
+  tr.classList.toggle("buka", terbuka);
+  tr.setAttribute("aria-expanded", String(terbuka));
+});
+
+el.tabel.addEventListener("keydown", (e) => {
+  if ((e.key === "Enter" || e.key === " ") && e.target.matches("tr.baris-j")) {
+    e.preventDefault();
+    e.target.click();
+  }
+});
+
+$("#cek-penuh").addEventListener("change", (e) => {
+  state.penuh = e.target.checked;
+  el.tabel.classList.toggle("penuh", state.penuh);
+});
+$("#cek-masalah").addEventListener("change", (e) => {
+  state.cekMasalah = e.target.checked;
+  gambarTabel();
+});
+
 el.kategori.addEventListener("click", (e) => {
   const c = e.target.closest(".chip");
   if (!c) return;
@@ -405,6 +542,7 @@ document.addEventListener("keydown", (e) => {
   if (e.altKey && (e.code === "Digit1" || e.code === "Digit2")) {
     e.preventDefault();
     setMode(e.code === "Digit1" ? MODE.TG : MODE.OTOMAX);
+    if (state.tab === "tabel") setTab("salin"); // memilih mode berarti mau menyalin
   } else if (e.key === "/" && !["INPUT", "TEXTAREA"].includes(document.activeElement.tagName)) {
     e.preventDefault();
     fokusCari();
@@ -465,13 +603,14 @@ new ResizeObserver(([e]) => html.style.setProperty("--tinggi-atas", `${Math.ceil
 /* ---------- mulai ---------- */
 
 setMode(state.mode);
-gambarDaftar();
+setTab(state.tab, { simpanHash: false });
 fokusCari();
 
 state.store = await bukaStore({
   onData: (items) => {
     state.items = items;
     state.indeks = buatIndeks(items);
+    hitungMasalah();
     if (state.kategori && !items.some((i) => katDari(i) === state.kategori)) state.kategori = null;
     gambarSemua();
   },

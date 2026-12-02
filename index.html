@@ -13,6 +13,11 @@
     <div class="baris">
       <h1>CS Aemitra</h1>
 
+      <nav class="tab" role="tablist" aria-label="Tampilan">
+        <button type="button" role="tab" data-tab="salin" aria-selected="true">Salin jawaban</button>
+        <button type="button" role="tab" data-tab="tabel" aria-selected="false">Tabel <span id="tab-jumlah" class="tab-jumlah"></span></button>
+      </nav>
+
       <div class="mode" role="radiogroup" aria-label="Mode balasan">
         <button type="button" role="radio" data-mode="tg" aria-checked="true">
           Telegram / WhatsApp <kbd>Alt+1</kbd>
@@ -47,6 +52,15 @@
 
   <div id="banner"></div>
   <main id="daftar" aria-live="polite"></main>
+
+  <section id="tabel" class="tabel-view" hidden aria-label="Tabel semua jawaban">
+    <div class="tabel-bar">
+      <p id="tabel-ringkas" class="tabel-ringkas"></p>
+      <label class="cek"><input type="checkbox" id="cek-penuh"> Teks lengkap</label>
+      <label class="cek"><input type="checkbox" id="cek-masalah"> Hanya yang perlu dicek</label>
+    </div>
+    <div id="tabel-isi" class="tabel-wrap"></div>
+  </section>
   <footer id="status" class="status"></footer>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <input type="file" id="berkas" accept="application/json,.json" hidden>

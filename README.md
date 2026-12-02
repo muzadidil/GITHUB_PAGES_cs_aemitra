@@ -30,6 +30,26 @@ baris baru walau datanya keliru.
 Pintasan: `/` ke kotak cari, `Esc` mengosongkan pencarian, panah atas/bawah
 memilih hasil. Kembali ke jendela ini otomatis menyorot kotak cari.
 
+## Tab Tabel: memeriksa semua jawaban
+
+Tab **Tabel** (atau alamat `.../#tabel`) menampilkan seluruh jawaban dalam satu
+tabel: singkatan, kode lama, keterangan, kategori, versi Telegram/WhatsApp dan
+versi OtomaX berdampingan, panjang tiap versi, dan hasil pemeriksaan otomatis.
+
+- Kotak cari dan tombol kategori ikut menyaring tabel.
+- Klik judul kolom untuk mengurutkan (Singkatan, Kategori, Panjang). Klik lagi
+  untuk membalik, klik ketiga kembali ke urutan bawaan.
+- Teks dipotong lima baris. Klik barisnya, atau centang *Teks lengkap*, untuk
+  melihat semuanya apa adanya; `{token}` diberi tanda.
+- Kolom **Cek**: `OK`; `Cek n` untuk peringatan (misalnya token tidak dikenal);
+  `Galat n` untuk kesalahan (versi kosong, OtomaX berisi Enter, kode lama
+  bentrok dengan jawaban lain). Penjelasannya muncul di bawah barisnya. Centang
+  *Hanya yang perlu dicek* untuk menyaring, dan tanda `!` muncul di tombol tab
+  bila ada yang bermasalah.
+- Tombol **Ubah** di tiap baris (bila Firestore tersambung).
+
+Alt+1 atau Alt+2 membawa kembali ke tab Salin.
+
 ## Mengubah jawaban
 
 Tombol **Ubah** di tiap kartu dan **+ Jawaban** di kanan atas. Setiap jawaban
@@ -111,7 +131,8 @@ Tanpa langkah build: HTML, CSS, dan JavaScript biasa; Firebase SDK dimuat dari C
 node --test "test/*.test.mjs"
 ```
 
-Memeriksa pemformatan waktu, pengisian token, pencarian, dan kesehatan
+Memeriksa pemformatan waktu, pengisian token, pencarian, aturan pemeriksaan
+jawaban (yang dipakai dialog Ubah dan tab Tabel), dan kesehatan
 `data/jawaban.json` (tidak ada Enter di versi OtomaX, tidak ada nama ganda,
 semua token dikenal).
 

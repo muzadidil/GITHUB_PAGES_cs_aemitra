@@ -71,3 +71,50 @@ test("draf satu baris: titik ditambah di akhir baris berhuruf, token dan emoji d
     "Selamat malam. Deposit tutup 22.00 WIB 🚫 {ttd}",
   );
 });
+
+/* ---- periksaJawaban (dipakai dialog dan tab Tabel) ---- */
+import { periksaJawaban } from "../js/expand.js";
+
+const dasar = [
+  { key: "halo", alias: ["1"], tg: "Hi\n{ttd}", otomax: "Hi {ttd}" },
+  { key: "ttd", alias: [], tg: "ttd", otomax: "ttd" },
+];
+const baik = { key: "baru", alias: ["b1"], tg: "a\nb", otomax: "a b" };
+
+test("periksaJawaban: jawaban yang benar lolos tanpa galat dan peringatan", () => {
+  const r = periksaJawaban(baik, dasar, { baru: true });
+  assert.deepEqual([r.galat, r.peringatan], [[], []]);
+  // jawaban yang sudah ada tidak dianggap bentrok dengan dirinya sendiri
+  assert.deepEqual(periksaJawaban(dasar[0], dasar).galat, []);
+});
+
+test("periksaJawaban: singkatan", () => {
+  const galat = (d, baru = true) => periksaJawaban({ ...baik, ...d }, dasar, { baru }).galat.join(" | ");
+  assert.match(galat({ key: "" }), /wajib diisi/);
+  assert.match(galat({ key: "a b" }), /huruf kecil/);
+  assert.match(galat({ key: "Halo" }), /huruf kecil/);
+  assert.match(galat({ key: "jam" }), /token tanggal/);
+  assert.match(galat({ key: "halo" }), /sudah ada/);
+  assert.match(galat({ key: "1" }), /sudah ada/); // bentrok dengan kode lama
+  assert.equal(galat({ key: "halo" }, false).includes("sudah ada"), false); // mengubah yang sudah ada
+});
+
+test("periksaJawaban: alias", () => {
+  const galat = (alias) => periksaJawaban({ ...baik, alias }, dasar, { baru: true }).galat.join(" | ");
+  assert.match(galat(["1"]), /sudah dipakai oleh "halo"/);
+  assert.match(galat(["ttd"]), /sudah dipakai oleh "ttd"/);
+  assert.match(galat(["baru"]), /sama dengan singkatan/);
+  assert.match(galat(["x y"]), /tidak valid/);
+  assert.match(galat(["hari"]), /token tanggal/);
+});
+
+test("periksaJawaban: teks kosong, OtomaX berbaris baru, token tak dikenal", () => {
+  const r = (d) => periksaJawaban({ ...baik, ...d }, dasar, { baru: true });
+  assert.match(r({ tg: "  " }).galat.join(), /Telegram\/WhatsApp masih kosong/);
+  assert.match(r({ otomax: "" }).galat.join(), /OtomaX masih kosong/);
+  assert.match(r({ otomax: "satu\ndua" }).galat.join(), /baris baru/);
+  const p = r({ tg: "x {salah}", otomax: "y {salah2}" });
+  assert.deepEqual(p.galat, []);
+  assert.equal(p.peringatan.length, 2);
+  assert.match(p.peringatan[0], /\{salah\}/);
+});

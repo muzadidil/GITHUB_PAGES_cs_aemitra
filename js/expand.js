@@ -103,3 +103,41 @@ export function drafSatuBaris(tg) {
     .map((b) => (/[\p{L}\p{N}]$/u.test(b) ? b + "." : b))
     .join(" ");
 }
+
+const POLA_NAMA = /^[a-z0-9_]+$/;
+
+/**
+ * Memeriksa satu jawaban terhadap seluruh daftar. `galat` berarti tidak boleh disimpan,
+ * `peringatan` hanya pemberitahuan. `baru`: singkatannya sedang dibuat (tidak boleh sudah ada).
+ * Dipakai bersama oleh dialog ubah dan tab Tabel.
+ */
+export function periksaJawaban(d, items, { baru = false } = {}) {
+  const galat = [];
+  const peringatan = [];
+  const alias = d.alias || [];
+  const lain = items.filter((i) => i.key !== d.key);
+  const dipakai = (nama) => lain.find((i) => i.key === nama || (i.alias || []).includes(nama));
+
+  if (!d.key) galat.push("Singkatan wajib diisi.");
+  else if (!POLA_NAMA.test(d.key)) galat.push("Singkatan hanya boleh huruf kecil a-z, angka, dan garis bawah (_).");
+  else if (RESERVED.includes(d.key)) galat.push(`"${d.key}" dipakai untuk token tanggal, pilih singkatan lain.`);
+  else if (baru && items.some((i) => i.key === d.key || (i.alias || []).includes(d.key))) galat.push(`Singkatan "${d.key}" sudah ada.`);
+
+  for (const a of alias) {
+    if (!POLA_NAMA.test(a)) galat.push(`Alias "${a}" tidak valid (hanya a-z, angka, garis bawah).`);
+    else if (a === d.key) galat.push(`Alias "${a}" sama dengan singkatan.`);
+    else if (RESERVED.includes(a)) galat.push(`Alias "${a}" dipakai untuk token tanggal.`);
+    else if (dipakai(a)) galat.push(`Alias "${a}" sudah dipakai oleh "${dipakai(a).key}".`);
+  }
+
+  if (!(d.tg || "").trim()) galat.push("Versi Telegram/WhatsApp masih kosong.");
+  if (!(d.otomax || "").trim()) galat.push("Versi OtomaX masih kosong (setiap jawaban perlu dua bentuk).");
+  else if (/[\r\n]/.test(d.otomax)) galat.push("Versi OtomaX berisi baris baru (Enter); OtomaX harus satu baris.");
+
+  const indeksBaru = buatIndeks([...lain, { ...d, alias, key: d.key || "_baru" }]);
+  for (const [nama, teks] of [["Telegram/WhatsApp", d.tg || ""], ["OtomaX", d.otomax || ""]]) {
+    const tak = tokenTakDikenal(teks, indeksBaru);
+    if (tak.length) peringatan.push(`Versi ${nama}: token tidak dikenal ${tak.map((t) => `{${t}}`).join(", ")} (akan tampil apa adanya).`);
+  }
+  return { galat, peringatan, indeksBaru };
+}
