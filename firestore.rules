@@ -1,0 +1,26 @@
+rules_version = '2';
+
+// Aturan Firestore untuk CS Aemitra.
+// Sesuai keputusan pemilik: tanpa login, siapa pun yang punya alamat situs boleh membaca
+// DAN mengubah. Aturan ini hanya memastikan bentuk datanya benar (bukan melindungi dari
+// perusakan). Simpan cadangan lewat menu "Unduh cadangan (JSON)" di situs.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /jawaban/{kunci} {
+      allow read: if true;
+
+      allow create, update: if kunci.matches('^[a-z0-9_]{1,40}$')
+        && request.resource.data.keys().hasOnly(['key', 'kategori', 'judul', 'alias', 'tg', 'otomax', 'urut'])
+        && request.resource.data.keys().hasAll(['key', 'kategori', 'tg', 'otomax', 'urut'])
+        && request.resource.data.key == kunci
+        && request.resource.data.kategori is string && request.resource.data.kategori.size() <= 80
+        && (!('judul' in request.resource.data) || (request.resource.data.judul is string && request.resource.data.judul.size() <= 300))
+        && (!('alias' in request.resource.data) || (request.resource.data.alias is list && request.resource.data.alias.size() <= 20))
+        && request.resource.data.tg is string && request.resource.data.tg.size() <= 10000
+        && request.resource.data.otomax is string && request.resource.data.otomax.size() <= 10000
+        && request.resource.data.urut is number;
+
+      allow delete: if true;
+    }
+  }
+}

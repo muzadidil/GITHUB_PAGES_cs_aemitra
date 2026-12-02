@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="id" data-mode="tg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>CS Aemitra</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='30' font-weight='700' text-anchor='middle' fill='white'%3ECS%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="atas">
+    <div class="baris">
+      <h1>CS Aemitra</h1>
+
+      <div class="mode" role="radiogroup" aria-label="Mode balasan">
+        <button type="button" role="radio" data-mode="tg" aria-checked="true">
+          Telegram / WhatsApp <kbd>Alt+1</kbd>
+        </button>
+        <button type="button" role="radio" data-mode="otomax" aria-checked="false">
+          OtomaX <kbd>Alt+2</kbd>
+        </button>
+      </div>
+
+      <div class="aksi">
+        <button type="button" id="btn-baru" class="utama" title="Tambah jawaban baru">+ Jawaban</button>
+        <div class="menu-wrap">
+          <button type="button" id="btn-menu" aria-haspopup="true" aria-expanded="false" aria-label="Menu lainnya">&#8943;</button>
+          <div id="menu" class="menu" hidden>
+            <button type="button" id="mn-unduh">Unduh cadangan (JSON)</button>
+            <button type="button" id="mn-impor">Impor dari berkas&hellip;</button>
+            <button type="button" id="mn-repo">Pulihkan dari data repo</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p id="catatan-mode" class="catatan-mode"></p>
+
+    <div class="cari">
+      <input id="q" type="search" placeholder="Ketik singkatan atau kata kunci, lalu Enter untuk menyalin   ( / )"
+             autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Cari jawaban">
+    </div>
+  </header>
+
+  <nav id="kategori" class="kategori" aria-label="Kategori"></nav>
+
+  <div id="banner"></div>
+  <main id="daftar" aria-live="polite"></main>
+  <footer id="status" class="status"></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <input type="file" id="berkas" accept="application/json,.json" hidden>
+
+  <dialog id="dlg">
+    <form id="form" autocomplete="off" novalidate>
+      <h2 id="dlg-judul">Jawaban</h2>
+
+      <div class="kolom3">
+        <label>Singkatan
+          <input name="key" maxlength="40" spellcheck="false" placeholder="mis. id_agen">
+        </label>
+        <label>Kategori
+          <input name="kategori" list="dl-kategori" placeholder="mis. PLN">
+          <datalist id="dl-kategori"></datalist>
+        </label>
+        <label>Kode lama / alias
+          <input name="alias" spellcheck="false" placeholder="pisahkan dengan koma">
+        </label>
+      </div>
+      <label>Keterangan singkat (untuk pencarian)
+        <input name="judul" placeholder="mis. cara cek ID Agen">
+      </label>
+
+      <div class="dua">
+        <div class="sisi sisi-tg">
+          <label>Telegram / WhatsApp <small>boleh banyak baris</small>
+            <textarea name="tg" rows="10" spellcheck="false"></textarea>
+          </label>
+          <div class="pratinjau"><b>Hasil disalin</b><pre id="pv-tg"></pre></div>
+        </div>
+        <div class="sisi sisi-ox">
+          <label>OtomaX <small>satu baris, tanpa Enter</small>
+            <textarea name="otomax" rows="10" spellcheck="false"></textarea>
+          </label>
+          <div class="ox-alat">
+            <button type="button" id="btn-draf" title="Mengisi dari versi Telegram/WA: baris disambung spasi">Buat draf dari versi Telegram/WA</button>
+            <span id="hitung" class="hitung"></span>
+          </div>
+          <div class="pratinjau"><b>Hasil disalin</b><pre id="pv-ox"></pre></div>
+        </div>
+      </div>
+
+      <p class="petunjuk">
+        Token: <code>{ttd}</code> tanda tangan, <code>{tanggal:dd/MM/yyyy}</code>, <code>{jam}</code>, <code>{hari}</code>;
+        <code>{nama}</code> memanggil jawaban lain.
+      </p>
+      <ul id="galat" class="masalah"></ul>
+
+      <div class="tombol">
+        <button type="button" id="btn-hapus" class="bahaya">Hapus</button>
+        <span class="renggang"></span>
+        <button type="button" id="btn-batal">Batal</button>
+        <button type="submit" id="btn-simpan" class="utama">Simpan</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

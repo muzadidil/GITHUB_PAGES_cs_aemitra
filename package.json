@@ -1,0 +1,9 @@
+{
+  "name": "cs-aemitra",
+  "private": true,
+  "type": "module",
+  "description": "Jawaban CS Aemitra: GitHub Pages + Firestore",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\""
+  }
+}

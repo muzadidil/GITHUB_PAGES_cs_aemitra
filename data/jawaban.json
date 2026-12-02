@@ -1,0 +1,1270 @@
+[
+  {
+    "key": "ttd",
+    "kategori": "Tanda tangan",
+    "judul": "tanda tangan saja",
+    "alias": [
+      "f"
+    ],
+    "tg": "\n______\n\nDisampaikan oleh\n\nCS AEMITRA : #FUAD\nWAKTU : {tanggal:dd/MM/yyyy} {jam}\n🙏😊❤️",
+    "otomax": ": CS #FUAD WAKTU : {tanggal:dd/MM/yyyy} {jam} :-)",
+    "urut": 1
+  },
+  {
+    "key": "halo",
+    "kategori": "Sapaan dan penutup",
+    "judul": "sapaan pembuka",
+    "alias": [
+      "1",
+      "1t"
+    ],
+    "tg": "Hi kak, dengan CS AEMITRA, ada yg bisa kita bantu?\n{ttd}",
+    "otomax": "Hi kak, dengan CS AEMITRA, ada yg bisa kita bantu? {ttd}",
+    "urut": 2
+  },
+  {
+    "key": "salam",
+    "kategori": "Sapaan dan penutup",
+    "judul": "jawaban salam, lalu tanya ada yang bisa dibantu",
+    "alias": [],
+    "tg": "{was}\nMaaf, ada yang bisa kami bantu kak?\n{ttd}",
+    "otomax": "{was} Maaf, ada yang bisa kami bantu kak? {ttd}",
+    "urut": 3
+  },
+  {
+    "key": "malam",
+    "kategori": "Sapaan dan penutup",
+    "judul": "sapaan malam: cek saldo, deposit tutup pukul 22.00",
+    "alias": [],
+    "tg": "Selamat malam Mitra AE\nSilakan dicek saldonya\nDeposit All bank Close pukul 22.00 WIB 🚫🚫\nTransaksi All produk Lancarrr\nSilakan yang mau tiket deposit",
+    "otomax": "Selamat malam Mitra AE. Silakan dicek saldonya. Deposit All bank Close pukul 22.00 WIB 🚫🚫 Transaksi All produk Lancarrr. Silakan yang mau tiket deposit.",
+    "urut": 4
+  },
+  {
+    "key": "lagi",
+    "kategori": "Sapaan dan penutup",
+    "judul": "tanya apakah ada kendala lain",
+    "alias": [
+      "5"
+    ],
+    "tg": "Apakah ada kendala kembali yang perlu kita bantu kaka?\n{ttd}",
+    "otomax": "Apakah ada kendala kembali yang perlu kita bantu kaka? {ttd}",
+    "urut": 5
+  },
+  {
+    "key": "selesai",
+    "kategori": "Sapaan dan penutup",
+    "judul": "penutup kalau tidak ada kendala lagi",
+    "alias": [
+      "51"
+    ],
+    "tg": "Jika tidak ada, selamat bertransaksi kembali, kami sampaikan terima kasih.\n{ttd}",
+    "otomax": "Jika tidak ada, selamat bertransaksi kembali, kami sampaikan terima kasih. {ttd}",
+    "urut": 6
+  },
+  {
+    "key": "sama_sama",
+    "kategori": "Sapaan dan penutup",
+    "judul": "balasan ucapan terima kasih",
+    "alias": [
+      "52"
+    ],
+    "tg": "Baik, sama-sama. Semoga selalu diberikan kelancaran usahanya, dan AEMITRA selalu di hati Anda.\n{ttd}",
+    "otomax": "Baik, sama-sama. Semoga selalu diberikan kelancaran usahanya, dan AEMITRA selalu di hati Anda. {ttd}",
+    "urut": 7
+  },
+  {
+    "key": "teratasi",
+    "kategori": "Sapaan dan penutup",
+    "judul": "kendala sudah teratasi (contoh bawaan)",
+    "alias": [
+      "4"
+    ],
+    "tg": "Terima kasih atas kesabarannya.\n\nKendala sudah teratasi. Silakan dicoba kembali, dan kabari saya kalau masih ada yang kurang.",
+    "otomax": "Terima kasih atas kesabarannya. Kendala sudah teratasi. Silakan dicoba kembali, dan kabari saya kalau masih ada yang kurang.",
+    "urut": 8
+  },
+  {
+    "key": "tim",
+    "kategori": "Sapaan dan penutup",
+    "judul": "diteruskan ke tim terkait (contoh bawaan)",
+    "alias": [
+      "10"
+    ],
+    "tg": "Baik, akan saya teruskan ke tim terkait. Perkembangannya saya kabari lagi.",
+    "otomax": "Baik, akan saya teruskan ke tim terkait. Perkembangannya saya kabari lagi.",
+    "urut": 9
+  },
+  {
+    "key": "penutup",
+    "kategori": "Sapaan dan penutup",
+    "judul": "penutup dengan salam (contoh bawaan)",
+    "alias": [
+      "99"
+    ],
+    "tg": "Terima kasih sudah menghubungi kami hari ini.\n\nJika ada kendala lain jangan ragu hubungi kami kembali. {wass}",
+    "otomax": "Terima kasih sudah menghubungi kami hari ini. Jika ada kendala lain jangan ragu hubungi kami kembali. {wass}",
+    "urut": 10
+  },
+  {
+    "key": "proses",
+    "kategori": "Mohon tunggu dan tindak lanjut",
+    "judul": "transaksi masih diproses, belum bisa dibatalkan/disukseskan",
+    "alias": [
+      "2"
+    ],
+    "tg": "Mohon maaf, transaksi sedang dalam proses dan sedang kami bantu, mohon tunggu ya kak. Transaksi dalam proses tidak dapat kami batalkan/sukseskan.\n{ttd}",
+    "otomax": "Mohon maaf, transaksi sedang dalam proses dan sedang kami bantu, mohon tunggu ya kak. Transaksi dalam proses tidak dapat kami batalkan/sukseskan. {ttd}",
+    "urut": 11
+  },
+  {
+    "key": "on_proses",
+    "kategori": "Mohon tunggu dan tindak lanjut",
+    "judul": "ON proses, mohon tunggu",
+    "alias": [],
+    "tg": "ON proses ka, mohon tunggu ya, sedang kami bantu.\n{ttd}",
+    "otomax": "ON proses ka, mohon tunggu ya, sedang kami bantu. {ttd}",
+    "urut": 12
+  },
+  {
+    "key": "cek",
+    "kategori": "Mohon tunggu dan tindak lanjut",
+    "judul": "mohon tunggu, dicek ulang",
+    "alias": [
+      "3"
+    ],
+    "tg": "Baik, mohon tunggu, kita bantu cek ulang.\n{ttd}",
+    "otomax": "Baik, mohon tunggu, kita bantu cek ulang. {ttd}",
+    "urut": 13
+  },
+  {
+    "key": "cek_ulang",
+    "kategori": "Mohon tunggu dan tindak lanjut",
+    "judul": "mohon ditunggu cek ulang dan updatenya",
+    "alias": [],
+    "tg": "OK, mohon ditunggu cek ulang, ditunggu updatenya ya ka.\n{ttd}",
+    "otomax": "OK, mohon ditunggu cek ulang, ditunggu updatenya ya ka. {ttd}",
+    "urut": 14
+  },
+  {
+    "key": "tunggu_cek",
+    "kategori": "Mohon tunggu dan tindak lanjut",
+    "judul": "sedang dicek dan di-followup ke bagian terkait",
+    "alias": [],
+    "tg": "Maaf, mohon tunggu ya, sedang kami bantu cek dan followup ke bagian terkait.\n{ttd}",
+    "otomax": "Maaf, mohon tunggu ya, sedang kami bantu cek dan followup ke bagian terkait. {ttd}",
+    "urut": 15
+  },
+  {
+    "key": "tunggu_update",
+    "kategori": "Mohon tunggu dan tindak lanjut",
+    "judul": "sedang dicek, dikabari kalau ada update",
+    "alias": [],
+    "tg": "Ditunggu ya ka, sedang dalam proses cek. Kami info kembali jika sudah ada info update terbarunya ya ka 🙏🏻\n{ttd}",
+    "otomax": "Ditunggu ya ka, sedang dalam proses cek. Kami info kembali jika sudah ada info update terbarunya ya ka 🙏🏻 {ttd}",
+    "urut": 16
+  },
+  {
+    "key": "teruskan",
+    "kategori": "Mohon tunggu dan tindak lanjut",
+    "judul": "dicek ulang dan sudah diteruskan ke bagian terkait",
+    "alias": [
+      "32"
+    ],
+    "tg": "Baik kak, mohon tunggu, sedang kami bantu cek ulang. Jika sudah update akan kami infokan kembali ya kakak. Transaksi tersebut sudah kita bantu teruskan ke bagian terkait kami.\n{ttd}",
+    "otomax": "Baik kak, mohon tunggu, sedang kami bantu cek ulang. Jika sudah update akan kami infokan kembali ya kakak. Transaksi tersebut sudah kita bantu teruskan ke bagian terkait kami. {ttd}",
+    "urut": 17
+  },
+  {
+    "key": "dibaca",
+    "kategori": "Mohon tunggu dan tindak lanjut",
+    "judul": "komplain sudah dibaca dan dikonfirmasi ke CS deposit",
+    "alias": [],
+    "tg": "Baik, komplain sudah kita baca kak. Sudah kita bantu konfirmasi ke CS deposit, mohon tunggu updatenya. Bantu ingatkan kami jika ada komplain yang belum selesai. Terima kasih.\n{ttd}",
+    "otomax": "Baik, komplain sudah kita baca kak. Sudah kita bantu konfirmasi ke CS deposit, mohon tunggu updatenya. Bantu ingatkan kami jika ada komplain yang belum selesai. Terima kasih. {ttd}",
+    "urut": 18
+  },
+  {
+    "key": "padat",
+    "kategori": "Mohon tunggu dan tindak lanjut",
+    "judul": "produk sedang padat, tunggu reply sukses",
+    "alias": [
+      "22"
+    ],
+    "tg": "Mohon ditunggu untuk reply suksesnya ya kak, untuk produk tersebut sedang padat, sedang dalam penanganan pihak terkait 🙏🏻.\n{ttd}",
+    "otomax": "Mohon ditunggu untuk reply suksesnya ya kak, untuk produk tersebut sedang padat, sedang dalam penanganan pihak terkait 🙏🏻. {ttd}",
+    "urut": 19
+  },
+  {
+    "key": "followup",
+    "kategori": "Mohon tunggu dan tindak lanjut",
+    "judul": "transaksi padat, sudah di-followup ke rekon data",
+    "alias": [
+      "21"
+    ],
+    "tg": "Maaf, untuk transaksi padat sedang kami bantu dan sudah kami followup ke bagian rekon data. Mohon tunggu reply balasan, transaksi di atas mohon tunggu 😊🙏",
+    "otomax": "Maaf, untuk transaksi padat sedang kami bantu dan sudah kami followup ke bagian rekon data. Mohon tunggu reply balasan, transaksi di atas mohon tunggu 😊🙏",
+    "urut": 20
+  },
+  {
+    "key": "followup_rekon",
+    "kategori": "Mohon tunggu dan tindak lanjut",
+    "judul": "masih di-followup ke rekon data, kalau gagal saldo direfund",
+    "alias": [],
+    "tg": "Transaksi tersebut masih kami followup ke bagian rekon data, mohon tunggu. Jika transaksi tersebut gagal, saldonya akan di-refund.\n{ttd}",
+    "otomax": "Transaksi tersebut masih kami followup ke bagian rekon data, mohon tunggu. Jika transaksi tersebut gagal, saldonya akan di-refund. {ttd}",
+    "urut": 21
+  },
+  {
+    "key": "24jam",
+    "kategori": "Mohon tunggu dan tindak lanjut",
+    "judul": "di-followup ke bagian terkait, update maksimal 1x24 jam",
+    "alias": [],
+    "tg": "Transaksi tersebut mengalami kendala dan sedang kami followup ke bagian terkait kak, mohon tunggu. Jika transaksi tersebut gagal, saldonya akan direfund. Update maksimal 1x24 jam kak. Bantu ingatkan kami jika ada komplain yang belum selesai. Terima kasih.\n{ttd}",
+    "otomax": "Transaksi tersebut mengalami kendala dan sedang kami followup ke bagian terkait kak, mohon tunggu. Jika transaksi tersebut gagal, saldonya akan direfund. Update maksimal 1x24 jam kak. Bantu ingatkan kami jika ada komplain yang belum selesai. Terima kasih. {ttd}",
+    "urut": 22
+  },
+  {
+    "key": "recon",
+    "kategori": "Mohon tunggu dan tindak lanjut",
+    "judul": "sedang proses recon",
+    "alias": [
+      "23"
+    ],
+    "tg": "Mohon maaf terkait kendalanya, perihal transaksi tersebut sedang dalam proses recon, mohon tunggu update transaksinya. Terima kasih.",
+    "otomax": "Mohon maaf terkait kendalanya, perihal transaksi tersebut sedang dalam proses recon, mohon tunggu update transaksinya. Terima kasih.",
+    "urut": 23
+  },
+  {
+    "key": "reco",
+    "kategori": "Mohon tunggu dan tindak lanjut",
+    "judul": "sudah di-ReCo ke bagian terkait",
+    "alias": [
+      "33"
+    ],
+    "tg": "Mohon maaf terkait kendalanya, transaksi tersebut sudah kita bantu ReCo ke bagian terkait kami, maaf terkait ketidaknyamanannya.\n{ttd}",
+    "otomax": "Mohon maaf terkait kendalanya, transaksi tersebut sudah kita bantu ReCo ke bagian terkait kami, maaf terkait ketidaknyamanannya. {ttd}",
+    "urut": 24
+  },
+  {
+    "key": "pastikan",
+    "kategori": "Mohon tunggu dan tindak lanjut",
+    "judul": "belum bisa dipastikan, diproses secepatnya",
+    "alias": [
+      "24"
+    ],
+    "tg": "Maaf, belum bisa kita pastikan, kita bantu proses secepatnya. Terima kasih.",
+    "otomax": "Maaf, belum bisa kita pastikan, kita bantu proses secepatnya. Terima kasih.",
+    "urut": 25
+  },
+  {
+    "key": "refund",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "sudah refund; versi Telegram/WhatsApp ditambah cara cek saldo, mutasi, laporan",
+    "alias": [
+      "r",
+      "rt"
+    ],
+    "tg": "Transaksi tersebut sudah REFUND\nTransaksi yang sudah Gagal/Dibatalkan/Otomatis Refund\n(SALDO KEMBALI).\nCek saldo kembali via aplikasi, atau gunakan format:\n\nUntuk cek SALDO\nketik \"SALDO\" kirim ke WA center/menu PESAN di aplikasi\n\nUntuk cek MUTASI\nketik \"MUTASI\" kirim ke WA center/menu PESAN di aplikasi\n\nUntuk cek LAPORAN TRANSAKSI\nketik \"LAP\" kirim ke WA center/menu PESAN di aplikasi\n{ttd}",
+    "otomax": "Transaksi tersebut sudah REFUND (SALDO KEMBALI). {ttd}",
+    "urut": 26
+  },
+  {
+    "key": "refund_otomatis",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "transaksi gagal otomatis refund, cek saldo",
+    "alias": [],
+    "tg": "Transaksi gagal otomatis refund. Cek saldo kembali, ketik SALDO kirim ke salah satu center.\n{ttd}",
+    "otomax": "Transaksi gagal otomatis refund. Cek saldo kembali, ketik SALDO kirim ke salah satu center. {ttd}",
+    "urut": 27
+  },
+  {
+    "key": "refund_maaf",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "jawaban singkat \"Maaf, refund ka.\"",
+    "alias": [],
+    "tg": "Maaf, refund ka.\n{ttd}",
+    "otomax": "Maaf, refund ka. {ttd}",
+    "urut": 28
+  },
+  {
+    "key": "batal",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "sedang dicek, tidak bisa dibatalkan",
+    "alias": [
+      "31"
+    ],
+    "tg": "Mohon maaf, transaksi dalam proses pengecekan tidak bisa dibatalkan kak, mohon tunggu updatenya ya.\n{ttd}",
+    "otomax": "Mohon maaf, transaksi dalam proses pengecekan tidak bisa dibatalkan kak, mohon tunggu updatenya ya. {ttd}",
+    "urut": 29
+  },
+  {
+    "key": "tidak_batal",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "transaksi dalam proses/berhasil tidak bisa dibatalkan atau direfund",
+    "alias": [],
+    "tg": "Transaksi dalam proses/berhasil tidak dapat kami batalkan/refund.\n{ttd}",
+    "otomax": "Transaksi dalam proses/berhasil tidak dapat kami batalkan/refund. {ttd}",
+    "urut": 30
+  },
+  {
+    "key": "diabaikan",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "penyebab transaksi kedua diabaikan",
+    "alias": [],
+    "tg": "Penyebab transaksi diabaikan karena melakukan transaksi kedua sedangkan ada 1 transaksi yang masih dalam proses. Jadi untuk transaksi kedua mohon ditunggu transaksi pertamanya sukses dulu ya ka. (Diabaikan = gagal proses dan tidak memotong saldo)\n{ttd}",
+    "otomax": "Penyebab transaksi diabaikan karena melakukan transaksi kedua sedangkan ada 1 transaksi yang masih dalam proses. Jadi untuk transaksi kedua mohon ditunggu transaksi pertamanya sukses dulu ya ka. (Diabaikan = gagal proses dan tidak memotong saldo) {ttd}",
+    "urut": 31
+  },
+  {
+    "key": "valid",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "transaksi sukses dan SN valid, minta pastikan nomor dan paket",
+    "alias": [
+      "vt"
+    ],
+    "tg": "Kami cek transaksi tersebut sukses dan SN valid. Mohon untuk pastikan kembali:\n- Nomor sudah benar\n- Tidak ada paket berlangganan (misal: RBT, Paket Internet, pulsa SOS ke provider atau paket lain yang memungkinkan akan memotong pulsa saat ada pengisian pulsa)\n\nUntuk info lebih lanjut bisa call center CS Provider terkait.\n{ttd}",
+    "otomax": "Kami cek transaksi tersebut sukses dan SN valid. Mohon untuk pastikan kembali: 1. Nomor sudah benar. 2. Tidak ada paket berlangganan (misal: RBT, Paket Internet, pulsa SOS ke provider atau paket lain yang memungkinkan akan memotong pulsa saat ada pengisian pulsa). Untuk info lebih lanjut bisa call center CS Provider terkait. {ttd}",
+    "urut": 32
+  },
+  {
+    "key": "terpotong",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "faktor penyebab pulsa terpotong operator",
+    "alias": [],
+    "tg": "Beberapa faktor penyebab pulsa terpotong otomatis oleh operator:\n1. Pastikan nomor sudah diregistrasi\n2. Pastikan tidak ada langganan konten seperti NSP dan paket aktif lainnya\n3. Pastikan tidak ada hutang pulsa kepada operator\n4. Pastikan data off saat isi ulang\n\nSolusi / info lengkap hubungi call center operator.",
+    "otomax": "Beberapa faktor penyebab pulsa terpotong otomatis oleh operator: 1. Pastikan nomor sudah diregistrasi 2. Pastikan tidak ada langganan konten seperti NSP dan paket aktif lainnya 3. Pastikan tidak ada hutang pulsa kepada operator 4. Pastikan data off saat isi ulang. Solusi / info lengkap hubungi call center operator.",
+    "urut": 33
+  },
+  {
+    "key": "bukti",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "minta screenshot cek pulsa/paket yang tidak masuk",
+    "alias": [
+      "c"
+    ],
+    "tg": "Mohon maaf, terkait komplain pulsa/paket data tidak masuk, untuk bantu foto tidak masuknya -- cek pulsa/paket kemudian screenshot.\n{ttd}",
+    "otomax": "Mohon maaf, terkait komplain pulsa/paket data tidak masuk, untuk bantu foto tidak masuknya -- cek pulsa/paket kemudian screenshot. {ttd}",
+    "urut": 34
+  },
+  {
+    "key": "ewallet",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "minta screenshot history DANA, OVO, Shopee, LA",
+    "alias": [
+      "s"
+    ],
+    "tg": "Terkait komplain DANA, OVO, SHOPEE, LA tidak masuk, bantu sertakan screenshot dari history aplikasi tersebut untuk kita lakukan pengecekan ulang.\n{ttd}",
+    "otomax": "Terkait komplain DANA, OVO, SHOPEE, LA tidak masuk, bantu sertakan screenshot dari history aplikasi tersebut untuk kita lakukan pengecekan ulang. {ttd}",
+    "urut": 35
+  },
+  {
+    "key": "dana_sukses",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "transaksi DANA sudah sukses dan SN valid, tidak bisa dibatalkan; kalau merasa tidak masuk, minta video rekaman layar riwayat mutasi DANA tanpa diedit (versi OtomaX mengarahkan pengiriman video ke Telegram/WhatsApp, karena chat OtomaX hanya teks)",
+    "alias": [],
+    "tg": "Mohon maaf kak, transaksi DANA tersebut sudah SUKSES dan SN valid (tercantum pada balasan transaksi di atas), jadi saldo sudah terkirim ke nomor DANA tujuan.\n\nTransaksi yang sudah sukses tidak dapat kami batalkan maupun kami refund, karena sudah selesai diproses.\n\nAplikasi DANA yang sedang tidak bisa dibuka tidak mengubah status transaksi tersebut. Untuk kendala aplikasi atau akunnya, bisa langsung hubungi CS DANA.\n\nJika kakak tetap merasa saldonya tidak masuk, bantu kirimkan di chat ini:\n1. Video rekaman layar riwayat/mutasi transaksi DANA, tanpa diedit dan tanpa dipotong\n2. Pastikan terlihat nomor tujuan, nominal, serta tanggal dan jam transaksinya\n\nVideonya akan kami cek dan teruskan ke bagian terkait ya kak.\n{ttd}",
+    "otomax": "Mohon maaf kak, transaksi DANA tersebut sudah SUKSES dan SN valid (tercantum pada balasan transaksi di atas), jadi saldo sudah terkirim ke nomor DANA tujuan. Transaksi yang sudah sukses tidak dapat kami batalkan maupun kami refund, karena sudah selesai diproses. Aplikasi DANA yang sedang tidak bisa dibuka tidak mengubah status transaksi tersebut. Untuk kendala aplikasi atau akunnya, bisa langsung hubungi CS DANA. Jika kakak tetap merasa saldonya tidak masuk, bantu kirimkan: 1. Video rekaman layar riwayat/mutasi transaksi DANA, tanpa diedit dan tanpa dipotong. 2. Pastikan terlihat nomor tujuan, nominal, serta tanggal dan jam transaksinya. Chat ini hanya bisa teks, jadi videonya kirim lewat Telegram CS komplain transaksi t.me/aemitracso atau WhatsApp komplain wa.me/628999999475, nanti kami cek dan teruskan ke bagian terkait ya kak. {ttd}",
+    "urut": 36
+  },
+  {
+    "key": "shopee_sukses",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "sama seperti `dana_sukses`, untuk transaksi SHOPEE",
+    "alias": [],
+    "tg": "Mohon maaf kak, transaksi SHOPEE tersebut sudah SUKSES dan SN valid (tercantum pada balasan transaksi di atas), jadi saldo sudah terkirim ke nomor Shopee tujuan.\n\nTransaksi yang sudah sukses tidak dapat kami batalkan maupun kami refund, karena sudah selesai diproses.\n\nAplikasi Shopee yang sedang tidak bisa dibuka tidak mengubah status transaksi tersebut. Untuk kendala aplikasi atau akunnya, bisa langsung hubungi CS Shopee.\n\nJika kakak tetap merasa saldonya tidak masuk, bantu kirimkan di chat ini:\n1. Video rekaman layar riwayat/mutasi transaksi Shopee, tanpa diedit dan tanpa dipotong\n2. Pastikan terlihat nomor tujuan, nominal, serta tanggal dan jam transaksinya\n\nVideonya akan kami cek dan teruskan ke bagian terkait ya kak.\n{ttd}",
+    "otomax": "Mohon maaf kak, transaksi SHOPEE tersebut sudah SUKSES dan SN valid (tercantum pada balasan transaksi di atas), jadi saldo sudah terkirim ke nomor Shopee tujuan. Transaksi yang sudah sukses tidak dapat kami batalkan maupun kami refund, karena sudah selesai diproses. Aplikasi Shopee yang sedang tidak bisa dibuka tidak mengubah status transaksi tersebut. Untuk kendala aplikasi atau akunnya, bisa langsung hubungi CS Shopee. Jika kakak tetap merasa saldonya tidak masuk, bantu kirimkan: 1. Video rekaman layar riwayat/mutasi transaksi Shopee, tanpa diedit dan tanpa dipotong. 2. Pastikan terlihat nomor tujuan, nominal, serta tanggal dan jam transaksinya. Chat ini hanya bisa teks, jadi videonya kirim lewat Telegram CS komplain transaksi t.me/aemitracso atau WhatsApp komplain wa.me/628999999475, nanti kami cek dan teruskan ke bagian terkait ya kak. {ttd}",
+    "urut": 37
+  },
+  {
+    "key": "ovo_sukses",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "sama seperti `dana_sukses`, untuk transaksi OVO",
+    "alias": [],
+    "tg": "Mohon maaf kak, transaksi OVO tersebut sudah SUKSES dan SN valid (tercantum pada balasan transaksi di atas), jadi saldo sudah terkirim ke nomor OVO tujuan.\n\nTransaksi yang sudah sukses tidak dapat kami batalkan maupun kami refund, karena sudah selesai diproses.\n\nAplikasi OVO yang sedang tidak bisa dibuka tidak mengubah status transaksi tersebut. Untuk kendala aplikasi atau akunnya, bisa langsung hubungi CS OVO.\n\nJika kakak tetap merasa saldonya tidak masuk, bantu kirimkan di chat ini:\n1. Video rekaman layar riwayat/mutasi transaksi OVO, tanpa diedit dan tanpa dipotong\n2. Pastikan terlihat nomor tujuan, nominal, serta tanggal dan jam transaksinya\n\nVideonya akan kami cek dan teruskan ke bagian terkait ya kak.\n{ttd}",
+    "otomax": "Mohon maaf kak, transaksi OVO tersebut sudah SUKSES dan SN valid (tercantum pada balasan transaksi di atas), jadi saldo sudah terkirim ke nomor OVO tujuan. Transaksi yang sudah sukses tidak dapat kami batalkan maupun kami refund, karena sudah selesai diproses. Aplikasi OVO yang sedang tidak bisa dibuka tidak mengubah status transaksi tersebut. Untuk kendala aplikasi atau akunnya, bisa langsung hubungi CS OVO. Jika kakak tetap merasa saldonya tidak masuk, bantu kirimkan: 1. Video rekaman layar riwayat/mutasi transaksi OVO, tanpa diedit dan tanpa dipotong. 2. Pastikan terlihat nomor tujuan, nominal, serta tanggal dan jam transaksinya. Chat ini hanya bisa teks, jadi videonya kirim lewat Telegram CS komplain transaksi t.me/aemitracso atau WhatsApp komplain wa.me/628999999475, nanti kami cek dan teruskan ke bagian terkait ya kak. {ttd}",
+    "urut": 38
+  },
+  {
+    "key": "linkaja_sukses",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "sama seperti `dana_sukses`, untuk transaksi LinkAja",
+    "alias": [],
+    "tg": "Mohon maaf kak, transaksi LINKAJA tersebut sudah SUKSES dan SN valid (tercantum pada balasan transaksi di atas), jadi saldo sudah terkirim ke nomor LinkAja tujuan.\n\nTransaksi yang sudah sukses tidak dapat kami batalkan maupun kami refund, karena sudah selesai diproses.\n\nAplikasi LinkAja yang sedang tidak bisa dibuka tidak mengubah status transaksi tersebut. Untuk kendala aplikasi atau akunnya, bisa langsung hubungi CS LinkAja.\n\nJika kakak tetap merasa saldonya tidak masuk, bantu kirimkan di chat ini:\n1. Video rekaman layar riwayat/mutasi transaksi LinkAja, tanpa diedit dan tanpa dipotong\n2. Pastikan terlihat nomor tujuan, nominal, serta tanggal dan jam transaksinya\n\nVideonya akan kami cek dan teruskan ke bagian terkait ya kak.\n{ttd}",
+    "otomax": "Mohon maaf kak, transaksi LINKAJA tersebut sudah SUKSES dan SN valid (tercantum pada balasan transaksi di atas), jadi saldo sudah terkirim ke nomor LinkAja tujuan. Transaksi yang sudah sukses tidak dapat kami batalkan maupun kami refund, karena sudah selesai diproses. Aplikasi LinkAja yang sedang tidak bisa dibuka tidak mengubah status transaksi tersebut. Untuk kendala aplikasi atau akunnya, bisa langsung hubungi CS LinkAja. Jika kakak tetap merasa saldonya tidak masuk, bantu kirimkan: 1. Video rekaman layar riwayat/mutasi transaksi LinkAja, tanpa diedit dan tanpa dipotong. 2. Pastikan terlihat nomor tujuan, nominal, serta tanggal dan jam transaksinya. Chat ini hanya bisa teks, jadi videonya kirim lewat Telegram CS komplain transaksi t.me/aemitracso atau WhatsApp komplain wa.me/628999999475, nanti kami cek dan teruskan ke bagian terkait ya kak. {ttd}",
+    "urut": 39
+  },
+  {
+    "key": "gopay_sukses",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "sama seperti `dana_sukses`, untuk transaksi GoPay (menyebut aplikasi Gojek/GoPay)",
+    "alias": [],
+    "tg": "Mohon maaf kak, transaksi GOPAY tersebut sudah SUKSES dan SN valid (tercantum pada balasan transaksi di atas), jadi saldo sudah terkirim ke nomor GoPay tujuan.\n\nTransaksi yang sudah sukses tidak dapat kami batalkan maupun kami refund, karena sudah selesai diproses.\n\nAplikasi Gojek/GoPay yang sedang tidak bisa dibuka tidak mengubah status transaksi tersebut. Untuk kendala aplikasi atau akunnya, bisa langsung hubungi CS GoPay.\n\nJika kakak tetap merasa saldonya tidak masuk, bantu kirimkan di chat ini:\n1. Video rekaman layar riwayat/mutasi transaksi GoPay, tanpa diedit dan tanpa dipotong\n2. Pastikan terlihat nomor tujuan, nominal, serta tanggal dan jam transaksinya\n\nVideonya akan kami cek dan teruskan ke bagian terkait ya kak.\n{ttd}",
+    "otomax": "Mohon maaf kak, transaksi GOPAY tersebut sudah SUKSES dan SN valid (tercantum pada balasan transaksi di atas), jadi saldo sudah terkirim ke nomor GoPay tujuan. Transaksi yang sudah sukses tidak dapat kami batalkan maupun kami refund, karena sudah selesai diproses. Aplikasi Gojek/GoPay yang sedang tidak bisa dibuka tidak mengubah status transaksi tersebut. Untuk kendala aplikasi atau akunnya, bisa langsung hubungi CS GoPay. Jika kakak tetap merasa saldonya tidak masuk, bantu kirimkan: 1. Video rekaman layar riwayat/mutasi transaksi GoPay, tanpa diedit dan tanpa dipotong. 2. Pastikan terlihat nomor tujuan, nominal, serta tanggal dan jam transaksinya. Chat ini hanya bisa teks, jadi videonya kirim lewat Telegram CS komplain transaksi t.me/aemitracso atau WhatsApp komplain wa.me/628999999475, nanti kami cek dan teruskan ke bagian terkait ya kak. {ttd}",
+    "urut": 40
+  },
+  {
+    "key": "tandingan",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "tanggapan tegas kalau agen memaksa transaksi sukses itu tidak masuk: data sukses dan SN valid, tidak bisa dibatalkan, tanpa video riwayat tanpa diedit tidak diproses lebih lanjut (versi OtomaX mengarahkan video ke Telegram/WhatsApp)",
+    "alias": [],
+    "tg": "Mohon maaf kak, kami mengerti kakak merasa belum menerimanya. Namun dari data kami transaksi tersebut tercatat SUKSES dengan SN valid, artinya sudah diproses dan terkirim ke nomor tujuan.\n\nTransaksi yang sudah sukses tidak dapat kami batalkan maupun kami refund. Supaya bisa kami tindak lanjuti, kami tetap membutuhkan bukti dari sisi kakak:\n1. Video rekaman layar riwayat/mutasi transaksi pada aplikasi tujuan, tanpa diedit dan tanpa dipotong\n2. Pastikan terlihat nomor tujuan, nominal, serta tanggal dan jam transaksinya\n\nMohon dicek juga apakah nomor tujuan yang kakak masukkan sudah benar, karena transaksi dikirim persis ke nomor tersebut.\n\nTanpa bukti tersebut kami belum bisa memproses lebih lanjut. Setelah videonya kami terima, akan kami cek dan teruskan ke bagian terkait ya kak.\n{ttd}",
+    "otomax": "Mohon maaf kak, kami mengerti kakak merasa belum menerimanya. Namun dari data kami transaksi tersebut tercatat SUKSES dengan SN valid, artinya sudah diproses dan terkirim ke nomor tujuan. Transaksi yang sudah sukses tidak dapat kami batalkan maupun kami refund. Supaya bisa kami tindak lanjuti, kami tetap membutuhkan bukti dari sisi kakak: 1. Video rekaman layar riwayat/mutasi transaksi pada aplikasi tujuan, tanpa diedit dan tanpa dipotong. 2. Pastikan terlihat nomor tujuan, nominal, serta tanggal dan jam transaksinya. Mohon dicek juga apakah nomor tujuan yang kakak masukkan sudah benar, karena transaksi dikirim persis ke nomor tersebut. Tanpa bukti tersebut kami belum bisa memproses lebih lanjut. Chat ini hanya bisa teks, jadi videonya kirim lewat Telegram CS komplain transaksi t.me/aemitracso atau WhatsApp komplain wa.me/628999999475, nanti kami cek dan teruskan ke bagian terkait ya kak. {ttd}",
+    "urut": 41
+  },
+  {
+    "key": "gagal",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "transaksi gagal: tidak ada produk masuk, saldo otomatis kembali, cek saldo, silakan diulang, kabari kalau saldo belum kembali",
+    "alias": [],
+    "tg": "Mohon maaf kak, transaksi tersebut GAGAL diproses, jadi tidak ada produk yang masuk ke nomor tujuan.\n\nSaldo otomatis dikembalikan (refund) ke saldo kakak. Cek saldo lewat aplikasi, atau ketik SALDO kirim ke salah satu center.\n\nSilakan dicoba kembali. Sebelum diulang, pastikan nomor tujuan sudah benar dan tidak dalam masa tenggang. Jika masih gagal, mohon konfirmasi ke kami ya kak.\n\nJika saldo belum kembali setelah dicek, kabari kami dengan menyebut nomor tujuan serta tanggal dan jam transaksinya.\n{ttd}",
+    "otomax": "Mohon maaf kak, transaksi tersebut GAGAL diproses, jadi tidak ada produk yang masuk ke nomor tujuan. Saldo otomatis dikembalikan (refund) ke saldo kakak. Cek saldo lewat aplikasi, atau ketik SALDO kirim ke salah satu center. Silakan dicoba kembali. Sebelum diulang, pastikan nomor tujuan sudah benar dan tidak dalam masa tenggang. Jika masih gagal, mohon konfirmasi ke kami ya kak. Jika saldo belum kembali setelah dicek, kabari kami dengan menyebut nomor tujuan serta tanggal dan jam transaksinya. {ttd}",
+    "urut": 42
+  },
+  {
+    "key": "nomor",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "minta nomor disertakan saat komplain",
+    "alias": [
+      "12"
+    ],
+    "tg": "Maaf, komplain langsung sertakan nomornya, agar bisa langsung kami cek.\n{ttd}",
+    "otomax": "Maaf, komplain langsung sertakan nomornya, agar bisa langsung kami cek. {ttd}",
+    "urut": 43
+  },
+  {
+    "key": "tujuan",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "tanya nomor tujuan",
+    "alias": [],
+    "tg": "Maaf, nomor tujuannya ka?\n{ttd}",
+    "otomax": "Maaf, nomor tujuannya ka? {ttd}",
+    "urut": 44
+  },
+  {
+    "key": "cek_tujuan",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "minta cek nomor tujuan dan masa tenggang",
+    "alias": [],
+    "tg": "Cek nomor tujuan kembali, pastikan nomornya benar dan tidak dalam masa tenggang.\n{ttd}",
+    "otomax": "Cek nomor tujuan kembali, pastikan nomornya benar dan tidak dalam masa tenggang. {ttd}",
+    "urut": 45
+  },
+  {
+    "key": "cek_saldo",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "minta tes cek saldo dan pastikan nomor terdaftar",
+    "alias": [],
+    "tg": "Bisa tes cek saldo dulu ya, pastikan nomor terdaftar dan nomor WA-nya sama ka.\n{ttd}",
+    "otomax": "Bisa tes cek saldo dulu ya, pastikan nomor terdaftar dan nomor WA-nya sama ka. {ttd}",
+    "urut": 46
+  },
+  {
+    "key": "7hari",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "batas komplain maksimal 7 hari setelah transaksi",
+    "alias": [],
+    "tg": "Maaf, untuk kendala komplain transaksinya segera komplain ya ka maksimal 7 hari setelah tanggal transaksi tersebut. Jadi semisal ada kendala transaksi sukses dan pulsa tidak masuk, langsung komplain/konfirmasi ke CS agar segera ditangani ya ka 🙏\n{ttd}",
+    "otomax": "Maaf, untuk kendala komplain transaksinya segera komplain ya ka maksimal 7 hari setelah tanggal transaksi tersebut. Jadi semisal ada kendala transaksi sukses dan pulsa tidak masuk, langsung komplain/konfirmasi ke CS agar segera ditangani ya ka 🙏 {ttd}",
+    "urut": 47
+  },
+  {
+    "key": "promo",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "penjelasan pulsa promo Telkomsel (kode SP)",
+    "alias": [
+      "sp"
+    ],
+    "tg": "Maaf, pulsa promo Telkomsel/spesial kode SP itu SN-nya 98% valid, sedangkan pulsa Telkomsel reguler itu SN valid 100%, bisa dicek untuk harganya.\n\nJadi untuk pulsa Telkomsel promo bisa saja masuknya lambat atau memang tidak masuk. Jika terjadi hal seperti tersebut bisa konfirmasi ke CS dan ditunggu updatenya maksimal 3 jam dari jam komplainnya.\n\nPulsa promo tidak mendapatkan poin setiap transaksinya.\n{ttd}",
+    "otomax": "Maaf, pulsa promo Telkomsel/spesial kode SP itu SN-nya 98% valid, sedangkan pulsa Telkomsel reguler itu SN valid 100%, bisa dicek untuk harganya. Jadi untuk pulsa Telkomsel promo bisa saja masuknya lambat atau memang tidak masuk. Jika terjadi hal seperti tersebut bisa konfirmasi ke CS dan ditunggu updatenya maksimal 3 jam dari jam komplainnya. Pulsa promo tidak mendapatkan poin setiap transaksinya. {ttd}",
+    "urut": 48
+  },
+  {
+    "key": "reguler",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "saldo dikembalikan, dialihkan ke pulsa reguler",
+    "alias": [
+      "rr"
+    ],
+    "tg": "Saldo sudah kami kembalikan ya ka, bisa dialihkan PULSA REGULER (kode S), di menu isi pulsa masukkan nomor dan pilih PULSA REGULER.\n{ttd}",
+    "otomax": "Saldo sudah kami kembalikan ya ka, bisa dialihkan PULSA REGULER (kode S), di menu isi pulsa masukkan nomor dan pilih PULSA REGULER. {ttd}",
+    "urut": 49
+  },
+  {
+    "key": "sakti_lambat",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "Telkomsel Sakti masuknya lambat, cek kuota di *363#",
+    "alias": [],
+    "tg": "Untuk pengisian tersebut memang masuknya lambat pak, mohon tunggu. Untuk kuotanya bisa dicek di *363# atau di aplikasi MyTelkomsel.\n{ttd}",
+    "otomax": "Untuk pengisian tersebut memang masuknya lambat pak, mohon tunggu. Untuk kuotanya bisa dicek di *363# atau di aplikasi MyTelkomsel. {ttd}",
+    "urut": 50
+  },
+  {
+    "key": "sakti_gagal",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "kode produk khusus nomor Telkomsel Sakti",
+    "alias": [],
+    "tg": "Maaf kode produk tersebut khusus nomor Telkomsel Sakti ka, akan otomatis gagal/tidak terproses jika bukan nomor Telkomsel Sakti ka. Cek ciri-ciri nomor Telkomsel Sakti ya ka.\n{ttd}",
+    "otomax": "Maaf kode produk tersebut khusus nomor Telkomsel Sakti ka, akan otomatis gagal/tidak terproses jika bukan nomor Telkomsel Sakti ka. Cek ciri-ciri nomor Telkomsel Sakti ya ka. {ttd}",
+    "urut": 51
+  },
+  {
+    "key": "penyebab",
+    "kategori": "Transaksi, refund, dan komplain",
+    "judul": "daftar penyebab pulsa tidak masuk (sangat panjang)",
+    "alias": [
+      "ptm"
+    ],
+    "tg": "Ada beberapa alasan mengapa pulsa yang dibeli sering tidak masuk ke nomor tujuan. Berikut adalah beberapa penyebab umum dan cara mengatasinya:\n\n1. Koneksi Jaringan yang Buruk\n\nPenyebab: Jaringan operator seluler yang lemah atau tidak stabil dapat menyebabkan keterlambatan dalam proses pengiriman pulsa.\n\nSolusi: Pastikan Anda berada di area dengan jaringan yang baik saat melakukan pembelian pulsa. Jika sinyal lemah, cobalah memindahkan lokasi atau menunggu jaringan menjadi lebih stabil.\n\n2. Kesalahan Input Nomor\n\nPenyebab: Salah memasukkan nomor tujuan saat membeli pulsa adalah salah satu alasan paling umum mengapa pulsa tidak masuk.\n\nSolusi: Selalu periksa dua kali nomor yang dimasukkan sebelum melakukan transaksi. Jika Anda salah memasukkan nomor, segera hubungi layanan pelanggan untuk meminta bantuan.\n\n3. Masalah dengan Server Penyedia Layanan\n\nPenyebab: Terkadang, server dari penyedia layanan pulsa bisa mengalami gangguan atau overload, menyebabkan keterlambatan dalam pengiriman pulsa.\n\nSolusi: Jika masalah ini terjadi, Anda mungkin perlu menunggu beberapa saat hingga server kembali normal. Cek saldo atau mutasi untuk memastikan apakah transaksi sudah berhasil.\n\n4. Pulsa Belum Terverifikasi\n\nPenyebab: Transaksi bisa saja belum terverifikasi secara otomatis oleh sistem, sehingga pulsa belum dikirimkan ke nomor tujuan.\n\nSolusi: Tunggu beberapa saat dan cek kembali saldo pulsa. Jika pulsa masih belum masuk, hubungi layanan pelanggan penyedia pulsa untuk verifikasi.\n\n5. Pembelian Melalui Platform Tidak Resmi\n\nPenyebab: Membeli pulsa melalui platform yang tidak terpercaya atau tidak resmi dapat meningkatkan risiko pulsa tidak masuk.\n\nSolusi: Pastikan Anda membeli pulsa dari platform atau agen resmi yang terpercaya.\n\n6. Gangguan pada Operator Seluler\n\nPenyebab: Operator seluler terkadang mengalami gangguan teknis yang dapat menyebabkan keterlambatan atau kegagalan pengiriman pulsa.\n\nSolusi: Periksa status operator melalui media sosial atau layanan pelanggan mereka untuk mengetahui apakah ada gangguan. Jika ada, Anda mungkin perlu menunggu hingga masalah tersebut diselesaikan.\n\n7. Saldo di Platform Penyedia Layanan Tidak Cukup\n\nPenyebab: Platform yang Anda gunakan untuk membeli pulsa mungkin kehabisan saldo untuk operator tertentu.\n\nSolusi: Cobalah membeli melalui platform lain atau hubungi layanan pelanggan dari platform yang Anda gunakan.\n\n8. Nomor Tujuan Bermasalah\n\nPenyebab: Nomor tujuan mungkin sedang dalam masa tenggang atau ada masalah lain yang menyebabkan pulsa tidak bisa masuk.\n\nSolusi: Pastikan nomor tujuan masih aktif dan tidak dalam masa tenggang. Jika nomor tersebut bermasalah, Anda mungkin perlu menghubungi operator untuk solusi.\n\nJika pulsa Anda tidak masuk setelah beberapa waktu, langkah terbaik adalah segera menghubungi layanan pelanggan dari platform penyedia atau operator seluler yang Anda gunakan untuk mendapatkan bantuan lebih lanjut.",
+    "otomax": "Ada beberapa alasan mengapa pulsa yang dibeli sering tidak masuk ke nomor tujuan. Berikut adalah beberapa penyebab umum dan cara mengatasinya: 1. Koneksi Jaringan yang Buruk. Penyebab: Jaringan operator seluler yang lemah atau tidak stabil dapat menyebabkan keterlambatan dalam proses pengiriman pulsa. Solusi: Pastikan Anda berada di area dengan jaringan yang baik saat melakukan pembelian pulsa. Jika sinyal lemah, cobalah memindahkan lokasi atau menunggu jaringan menjadi lebih stabil. 2. Kesalahan Input Nomor. Penyebab: Salah memasukkan nomor tujuan saat membeli pulsa adalah salah satu alasan paling umum mengapa pulsa tidak masuk. Solusi: Selalu periksa dua kali nomor yang dimasukkan sebelum melakukan transaksi. Jika Anda salah memasukkan nomor, segera hubungi layanan pelanggan untuk meminta bantuan. 3. Masalah dengan Server Penyedia Layanan. Penyebab: Terkadang, server dari penyedia layanan pulsa bisa mengalami gangguan atau overload, menyebabkan keterlambatan dalam pengiriman pulsa. Solusi: Jika masalah ini terjadi, Anda mungkin perlu menunggu beberapa saat hingga server kembali normal. Cek saldo atau mutasi untuk memastikan apakah transaksi sudah berhasil. 4. Pulsa Belum Terverifikasi. Penyebab: Transaksi bisa saja belum terverifikasi secara otomatis oleh sistem, sehingga pulsa belum dikirimkan ke nomor tujuan. Solusi: Tunggu beberapa saat dan cek kembali saldo pulsa. Jika pulsa masih belum masuk, hubungi layanan pelanggan penyedia pulsa untuk verifikasi. 5. Pembelian Melalui Platform Tidak Resmi. Penyebab: Membeli pulsa melalui platform yang tidak terpercaya atau tidak resmi dapat meningkatkan risiko pulsa tidak masuk. Solusi: Pastikan Anda membeli pulsa dari platform atau agen resmi yang terpercaya. 6. Gangguan pada Operator Seluler. Penyebab: Operator seluler terkadang mengalami gangguan teknis yang dapat menyebabkan keterlambatan atau kegagalan pengiriman pulsa. Solusi: Periksa status operator melalui media sosial atau layanan pelanggan mereka untuk mengetahui apakah ada gangguan. Jika ada, Anda mungkin perlu menunggu hingga masalah tersebut diselesaikan. 7. Saldo di Platform Penyedia Layanan Tidak Cukup. Penyebab: Platform yang Anda gunakan untuk membeli pulsa mungkin kehabisan saldo untuk operator tertentu. Solusi: Cobalah membeli melalui platform lain atau hubungi layanan pelanggan dari platform yang Anda gunakan. 8. Nomor Tujuan Bermasalah. Penyebab: Nomor tujuan mungkin sedang dalam masa tenggang atau ada masalah lain yang menyebabkan pulsa tidak bisa masuk. Solusi: Pastikan nomor tujuan masih aktif dan tidak dalam masa tenggang. Jika nomor tersebut bermasalah, Anda mungkin perlu menghubungi operator untuk solusi. Jika pulsa Anda tidak masuk setelah beberapa waktu, langkah terbaik adalah segera menghubungi layanan pelanggan dari platform penyedia atau operator seluler yang Anda gunakan untuk mendapatkan bantuan lebih lanjut.",
+    "urut": 52
+  },
+  {
+    "key": "cek_token",
+    "kategori": "PLN",
+    "judul": "itu baru cek token, belum transaksi (penjelasan)",
+    "alias": [],
+    "tg": "Itu belum transaksi ka, hanya cek token saja. Sekarang sistemnya kalau mau isi token PLN, setelah pilih nominal nanti ada cek token/cek nama dulu karena akhir-akhir ini banyak masukan dari mitra kami untuk keluarkan dulu namanya baru lanjut ke pembayaran. Jadi kami langsung turuti kemauan mitra demi kenyamanan.\n{ttd}",
+    "otomax": "Itu belum transaksi ka, hanya cek token saja. Sekarang sistemnya kalau mau isi token PLN, setelah pilih nominal nanti ada cek token/cek nama dulu karena akhir-akhir ini banyak masukan dari mitra kami untuk keluarkan dulu namanya baru lanjut ke pembayaran. Jadi kami langsung turuti kemauan mitra demi kenyamanan. {ttd}",
+    "urut": 53
+  },
+  {
+    "key": "cara_token",
+    "kategori": "PLN",
+    "judul": "cara melanjutkan transaksi token setelah cek nama",
+    "alias": [],
+    "tg": "Itu hanya cek token ka, silakan lakukan transaksi lagi di menu TOKEN PLN. Masukkan nomornya, pilih nominalnya, setelah muncul nama id pelanggan cek ke bawah lalu lanjut ke pembayaran.\n{ttd}",
+    "otomax": "Itu hanya cek token ka, silakan lakukan transaksi lagi di menu TOKEN PLN. Masukkan nomornya, pilih nominalnya, setelah muncul nama id pelanggan cek ke bawah lalu lanjut ke pembayaran. {ttd}",
+    "urut": 54
+  },
+  {
+    "key": "pln_lambat",
+    "kategori": "PLN",
+    "judul": "token PLN sedang lambat",
+    "alias": [],
+    "tg": "Maaf transaksi PLN token/PLN prabayar sedang lambat ka, mohon ditunggu reply sukses transaksinya ya ka.\n{ttd}",
+    "otomax": "Maaf transaksi PLN token/PLN prabayar sedang lambat ka, mohon ditunggu reply sukses transaksinya ya ka. {ttd}",
+    "urut": 55
+  },
+  {
+    "key": "pln_padat",
+    "kategori": "PLN",
+    "judul": "token PLN sedang padat",
+    "alias": [],
+    "tg": "Maaf transaksi PLN token/PLN prabayar sedang padat ka, mohon ditunggu reply sukses transaksinya ya ka 🙏\n{ttd}",
+    "otomax": "Maaf transaksi PLN token/PLN prabayar sedang padat ka, mohon ditunggu reply sukses transaksinya ya ka 🙏 {ttd}",
+    "urut": 56
+  },
+  {
+    "key": "pln_gangguan",
+    "kategori": "PLN",
+    "judul": "token PLN sedang tidak stabil",
+    "alias": [],
+    "tg": "Maaf untuk transaksi PLN prabayar / TOKEN sedang tidak stabil. Mohon tunggu reply balasan, transaksi di atas mohon tunggu.\n{ttd}",
+    "otomax": "Maaf untuk transaksi PLN prabayar / TOKEN sedang tidak stabil. Mohon tunggu reply balasan, transaksi di atas mohon tunggu. {ttd}",
+    "urut": 57
+  },
+  {
+    "key": "pln_idpel",
+    "kategori": "PLN",
+    "judul": "pastikan ID pelanggan benar, tidak diblokir, belum limit",
+    "alias": [],
+    "tg": "Pastikan id pelanggannya benar ya ka, tidak terblokir pihak PLN, dan tidak mencapai limit pengisiannya ya ka 🙏\n{ttd}",
+    "otomax": "Pastikan id pelanggannya benar ya ka, tidak terblokir pihak PLN, dan tidak mencapai limit pengisiannya ya ka 🙏 {ttd}",
+    "urut": 58
+  },
+  {
+    "key": "pln_gagal",
+    "kategori": "PLN",
+    "judul": "faktor penyebab PLN gagal diisi",
+    "alias": [],
+    "tg": "PLN gagal diisi biasanya ada beberapa faktor:\n1. Total KWH melebihi batas limit\n2. Ada perubahan daya\n3. Nomor diblokir PLN\n4. Nomor tujuan salah\nInfo lebih lanjut bisa hubungi PLN di 021 123",
+    "otomax": "PLN gagal diisi biasanya ada beberapa faktor: 1. Total KWH melebihi batas limit 2. Ada perubahan daya 3. Nomor diblokir PLN 4. Nomor tujuan salah. Info lebih lanjut bisa hubungi PLN di 021 123",
+    "urut": 59
+  },
+  {
+    "key": "tiket",
+    "kategori": "Deposit dan transfer",
+    "judul": "transfer sesuai tiket diproses otomatis",
+    "alias": [],
+    "tg": "Transfer sesuai tiket, akan terproses otomatis oleh system, yg sudah transfer mohon tunggu kembali ya kak.\n{ttd}",
+    "otomax": "Transfer sesuai tiket, akan terproses otomatis oleh system, yg sudah transfer mohon tunggu kembali ya kak. {ttd}",
+    "urut": 60
+  },
+  {
+    "key": "tiket_otomatis",
+    "kategori": "Deposit dan transfer",
+    "judul": "kalau sudah kirim sesuai tiket, tunggu, diproses otomatis",
+    "alias": [],
+    "tg": "Baik kak, jika sudah kirim sesuai tiket mohon tunggu, akan terproses otomatis ya kak.\n{ttd}",
+    "otomax": "Baik kak, jika sudah kirim sesuai tiket mohon tunggu, akan terproses otomatis ya kak. {ttd}",
+    "urut": 61
+  },
+  {
+    "key": "sesuai",
+    "kategori": "Deposit dan transfer",
+    "judul": "nominal sudah sesuai tiket, mohon tunggu",
+    "alias": [
+      "d2"
+    ],
+    "tg": "Nominal di atas sudah sesuai tiket ya, mohon tunggu, sesuai tiket terproses otomatis ya kakak.\n{ttd}",
+    "otomax": "Nominal di atas sudah sesuai tiket ya, mohon tunggu, sesuai tiket terproses otomatis ya kakak. {ttd}",
+    "urut": 62
+  },
+  {
+    "key": "tanya_tiket",
+    "kategori": "Deposit dan transfer",
+    "judul": "tanya apakah sudah transfer sesuai tiket",
+    "alias": [],
+    "tg": "Maaf, sudah transfer sesuai tiket ka?\n{ttd}",
+    "otomax": "Maaf, sudah transfer sesuai tiket ka? {ttd}",
+    "urut": 63
+  },
+  {
+    "key": "format_tiket",
+    "kategori": "Deposit dan transfer",
+    "judul": "format minta tiket deposit",
+    "alias": [],
+    "tg": "TIKET.NOMINAL.PIN\nContoh: TIKET.500000.4321\nKirim ke center. Pastikan transfer nominal dan no. rek tujuan sesuai dengan balasan dari tiket ya ka.",
+    "otomax": "TIKET.NOMINAL.PIN Contoh: TIKET.500000.4321 Kirim ke center. Pastikan transfer nominal dan no. rek tujuan sesuai dengan balasan dari tiket ya ka.",
+    "urut": 64
+  },
+  {
+    "key": "tanpa_tiket",
+    "kategori": "Deposit dan transfer",
+    "judul": "format konfirmasi transfer tanpa tiket (isian ke bawah)",
+    "alias": [
+      "ds"
+    ],
+    "tg": "Konfirmasi Transfer tanpa tiket:\nID AGEN                 :\nNAMATERDAFTAR  :\nBank tujuan            :\nalasan                     :\nNominal ditransfer :\nNama pengirim      :\nTgl Transfer             :\n\nDan Bantu Sertakan Bukti Transfer,",
+    "otomax": "Konfirmasi Transfer tanpa tiket: ID AGEN: / NAMATERDAFTAR: / Bank tujuan: / alasan: / Nominal ditransfer: / Nama pengirim: / Tgl Transfer: -- Dan Bantu Sertakan Bukti Transfer.",
+    "urut": 65
+  },
+  {
+    "key": "ds_contoh",
+    "kategori": "Deposit dan transfer",
+    "judul": "contoh pengisian konfirmasi transfer tanpa tiket",
+    "alias": [],
+    "tg": "CONTOH PENGISIAN TANPA TIKET:\nID AGEN                 : AE0000\nNAMATERDAFTAR  : NAMA TERDAFTAR\nBank tujuan            : MANDIRI\nalasan                     : Salah transfer seharusnya 50123\nNominal ditransfer : 50.023\nNama pengirim      : MUHAMMAD\nTgl Transfer             : 21 JULI 2018\n\nDan Bantu Sertakan Bukti Transfer,",
+    "otomax": "CONTOH: AE0000 / NAMA TERDAFTAR / MANDIRI / Salah transfer seharusnya 50123 / Nominal ditransfer 50.023 / MUHAMMAD / 21 JULI 2018. Dan Bantu Sertakan Bukti Transfer.",
+    "urut": 66
+  },
+  {
+    "key": "form_transfer",
+    "kategori": "Deposit dan transfer",
+    "judul": "formulir konfirmasi transfer tanpa tiket",
+    "alias": [],
+    "tg": "Konfirmasi Transfer tanpa tiket:\nID AGEN:\nNAMA TERDAFTAR:\nBank tujuan:\nAlasan (ex: salah tiket):\nNominal ditransfer:\nNama pengirim:\nTgl Transfer:\n\nBantu isi data dengan lengkap dan benar ya kak.",
+    "otomax": "Konfirmasi Transfer tanpa tiket -- ID AGEN: / NAMA TERDAFTAR: / Bank tujuan: / Alasan (ex: salah tiket): / Nominal ditransfer: / Nama pengirim: / Tgl Transfer: -- Bantu isi data dengan lengkap dan benar ya kak.",
+    "urut": 67
+  },
+  {
+    "key": "form_deposit",
+    "kategori": "Deposit dan transfer",
+    "judul": "formulir konfirmasi saldo deposit",
+    "alias": [],
+    "tg": "KONFIRMASI SALDO DEPOSIT\nID AGEN:\nNAMA TERDAFTAR:\nBank tujuan:\nNominal ditransfer:\nNama pengirim:\nTgl Transfer:\n\nBantu isi data dengan lengkap dan benar ya kak.",
+    "otomax": "KONFIRMASI SALDO DEPOSIT -- ID AGEN: / NAMA TERDAFTAR: / Bank tujuan: / Nominal ditransfer: / Nama pengirim: / Tgl Transfer: -- Bantu isi data dengan lengkap dan benar ya kak.",
+    "urut": 68
+  },
+  {
+    "key": "nominal",
+    "kategori": "Deposit dan transfer",
+    "judul": "tanya nominal, bank tujuan, dan transfer via apa",
+    "alias": [
+      "d1"
+    ],
+    "tg": "Maaf, nominal dan bank tujuannya ka? Serta transfer via apa?\n{ttd}",
+    "otomax": "Maaf, nominal dan bank tujuannya ka? Serta transfer via apa? {ttd}",
+    "urut": 69
+  },
+  {
+    "key": "belum_masuk",
+    "kategori": "Deposit dan transfer",
+    "judul": "nominal belum masuk ke rekening, minta koreksi mutasi",
+    "alias": [],
+    "tg": "Nominal tersebut belum ada masuk ke rekening kami, koreksi kembali mutasi rekening anda dan koreksi nominal yang anda transfer.\n{ttd}",
+    "otomax": "Nominal tersebut belum ada masuk ke rekening kami, koreksi kembali mutasi rekening anda dan koreksi nominal yang anda transfer. {ttd}",
+    "urut": 70
+  },
+  {
+    "key": "antrian",
+    "kategori": "Deposit dan transfer",
+    "judul": "diteruskan ke CS deposit, tunggu antrian input saldo",
+    "alias": [
+      "d3"
+    ],
+    "tg": "Ok, kami bantu cek dan teruskan ke CS deposit yang bersangkutan, mohon ditunggu antrian input saldo ya ka. Terima kasih.\n{ttd}",
+    "otomax": "Ok, kami bantu cek dan teruskan ke CS deposit yang bersangkutan, mohon ditunggu antrian input saldo ya ka. Terima kasih. {ttd}",
+    "urut": 71
+  },
+  {
+    "key": "urutan",
+    "kategori": "Deposit dan transfer",
+    "judul": "komplain deposit dijawab sesuai urutan",
+    "alias": [
+      "dtt"
+    ],
+    "tg": "Maaf, untuk komplain ke CS deposit akan dijawab 1/1 sesuai dengan urutan masing-masing mitra, jadi mohon tunggu antrian ya kak.\n{ttd}",
+    "otomax": "Maaf, untuk komplain ke CS deposit akan dijawab 1/1 sesuai dengan urutan masing-masing mitra, jadi mohon tunggu antrian ya kak. {ttd}",
+    "urut": 72
+  },
+  {
+    "key": "deposit",
+    "kategori": "Deposit dan transfer",
+    "judul": "arahkan komplain deposit ke CS deposit",
+    "alias": [
+      "dt"
+    ],
+    "tg": "Maaf, komplain mengenai saldo deposit silakan ke CS Telegram ybs kakak.\n\nCS bantuan deposit:\nklik t.me/aedeposit\n+62 853 11111649\n{ttd}",
+    "otomax": "Maaf, komplain mengenai saldo deposit silakan ke CS Telegram ybs kakak. CS bantuan deposit: klik t.me/aedeposit +62 853 11111649 {ttd}",
+    "urut": 73
+  },
+  {
+    "key": "jam21",
+    "kategori": "Deposit dan transfer",
+    "judul": "transfer di atas jam 21.00 diproses hari berikutnya",
+    "alias": [],
+    "tg": "Transfer di atas jam 21.00 akan diproses hari berikutnya minimal jam 03.00, karena bank sudah off, tidak mengeluarkan mutasi.\n{ttd}",
+    "otomax": "Transfer di atas jam 21.00 akan diproses hari berikutnya minimal jam 03.00, karena bank sudah off, tidak mengeluarkan mutasi. {ttd}",
+    "urut": 74
+  },
+  {
+    "key": "bri",
+    "kategori": "Deposit dan transfer",
+    "judul": "deposit BRI gangguan mutasi",
+    "alias": [],
+    "tg": "Deposit BRI GANGGUAN MUTASI. Bagi yang sudah terlanjur transfer ke BRI mohon tunggu ya, akan otomatis masuk jika BRI sudah normal kembali.",
+    "otomax": "Deposit BRI GANGGUAN MUTASI. Bagi yang sudah terlanjur transfer ke BRI mohon tunggu ya, akan otomatis masuk jika BRI sudah normal kembali.",
+    "urut": 75
+  },
+  {
+    "key": "alfa",
+    "kategori": "Deposit dan transfer",
+    "judul": "deposit Alfa/Indo buka 24 jam",
+    "alias": [],
+    "tg": "Deposit Alfa/Indo Open 24 jam",
+    "otomax": "Deposit Alfa/Indo Open 24 jam",
+    "urut": 76
+  },
+  {
+    "key": "alfa_otomatis",
+    "kategori": "Deposit dan transfer",
+    "judul": "deposit Alfa/Indo otomatis, wajib bayar maksimal 1 jam",
+    "alias": [],
+    "tg": "Deposit Alfa Indo Otomatis. Mohon untuk tidak hanya mencoba request saja. Setelah request wajib bayar maksimal 1 jam.",
+    "otomax": "Deposit Alfa Indo Otomatis. Mohon untuk tidak hanya mencoba request saja. Setelah request wajib bayar maksimal 1 jam.",
+    "urut": 77
+  },
+  {
+    "key": "alfa_nominal",
+    "kategori": "Deposit dan transfer",
+    "judul": "cara dan nominal deposit lewat Alfamart/Indomaret",
+    "alias": [],
+    "tg": "Isi saldo depositnya via ALFAMART, INDOMARET\nALFAMART = ALFA\nINDOMARET = INDO\n\nDownload Aplikasi AEMITRA terlebih dahulu. Silakan request kode pembayaran melalui aplikasi masing-masing.\n\nNOMINAL yang tersedia:\nRp 500.000\nRp 1.000.000\nRp 2.500.000\nRp 5.000.000\n\nKemudian lakukan pembayaran dengan menunjukkan kode yang sudah didapat, dengan konfirmasi pembayaran Tokopedia pada kasir yang bertugas.",
+    "otomax": "Isi saldo depositnya via ALFAMART, INDOMARET (ALFAMART = ALFA, INDOMARET = INDO). Download Aplikasi AEMITRA terlebih dahulu. Silakan request kode pembayaran melalui aplikasi masing-masing. NOMINAL yang tersedia: Rp 500.000, Rp 1.000.000, Rp 2.500.000, Rp 5.000.000. Kemudian lakukan pembayaran dengan menunjukkan kode yang sudah didapat, dengan konfirmasi pembayaran Tokopedia pada kasir yang bertugas.",
+    "urut": 78
+  },
+  {
+    "key": "alfa_jne",
+    "kategori": "Deposit dan transfer",
+    "judul": "deposit lewat Alfamart/Indomaret/JNE dan cara konfirmasinya",
+    "alias": [],
+    "tg": "Isi saldo depositnya via ALFAMART, INDOMARET, KANTOR POS\nALFAMART = ALFA\nINDOMARET = INDO\nKANTOR JNE = JNE\n\nNOMINAL yang tersedia: Rp 10.000, Rp 25.000, Rp 50.000, Rp 250.000, Rp 500.000, Rp 1.000.000\n\nKonfirmasi: DEP.ALFA.IDREF kirim ke center\n*ID Ref didapat pada struk pembayaran",
+    "otomax": "Isi saldo depositnya via ALFAMART, INDOMARET, KANTOR POS (ALFAMART = ALFA, INDOMARET = INDO, KANTOR JNE = JNE). NOMINAL yang tersedia: Rp 10.000, Rp 25.000, Rp 50.000, Rp 250.000, Rp 500.000, Rp 1.000.000. Konfirmasi: DEP.ALFA.IDREF kirim ke center *ID Ref didapat pada struk pembayaran",
+    "urut": 79
+  },
+  {
+    "key": "marchan",
+    "kategori": "Deposit dan transfer",
+    "judul": "cara minta kode bayar lewat menu MARCHAN",
+    "alias": [],
+    "tg": "Silakan bisa request kode bayarnya dulu ya ka, masuk di menu akun pada aplikasi, pilih MARCHAN, masukkan nomor terdaftar lalu masukkan nominal topup minimal 50rb - 1 juta, dan ditunggu kode bayarnya. Selanjutnya bisa bayar ke kasir (bilang bayar tagihan Tokopedia sesuai kode tagihannya).\n{ttd}",
+    "otomax": "Silakan bisa request kode bayarnya dulu ya ka, masuk di menu akun pada aplikasi, pilih MARCHAN, masukkan nomor terdaftar lalu masukkan nominal topup minimal 50rb - 1 juta, dan ditunggu kode bayarnya. Selanjutnya bisa bayar ke kasir (bilang bayar tagihan Tokopedia sesuai kode tagihannya). {ttd}",
+    "urut": 80
+  },
+  {
+    "key": "penarikan",
+    "kategori": "Deposit dan transfer",
+    "judul": "cara konfirmasi penarikan saldo",
+    "alias": [],
+    "tg": "Silakan langsung konfirm saja ya ID agen/nominal/alasan ditarik.\n\nUntuk penarikan saldo bantu konfirmasi ke nomor tersebut kak. +6281235277313",
+    "otomax": "Silakan langsung konfirm saja ya ID agen/nominal/alasan ditarik. Untuk penarikan saldo bantu konfirmasi ke nomor tersebut kak. +6281235277313",
+    "urut": 81
+  },
+  {
+    "key": "ganti_pin",
+    "kategori": "PIN, nomor, dan akun",
+    "judul": "format ganti PIN",
+    "alias": [],
+    "tg": "GANTI PIN = GP.PINLAMA.PINBARU\nContoh: GP.4321.1122\nKirim ke salah satu center transaksi",
+    "otomax": "GANTI PIN = GP.PINLAMA.PINBARU Contoh: GP.4321.1122 Kirim ke salah satu center transaksi",
+    "urut": 82
+  },
+  {
+    "key": "reset_pin",
+    "kategori": "PIN, nomor, dan akun",
+    "judul": "format reset PIN downline",
+    "alias": [],
+    "tg": "Cara Reset PIN Downline: RESET.IDAGEN.PINUPLINE#\nContoh: RESET.AE13245.4321#",
+    "otomax": "Cara Reset PIN Downline: RESET.IDAGEN.PINUPLINE# Contoh: RESET.AE13245.4321#",
+    "urut": 83
+  },
+  {
+    "key": "lupa_pin",
+    "kategori": "PIN, nomor, dan akun",
+    "judul": "cara cek PIN yang lupa, atau reset lewat upline",
+    "alias": [],
+    "tg": "Maaf, untuk PIN bisa dicek di SMS sukses awal pendaftarannya ya kak, atau jika pernah transaksi via SMS/WA center bisa dicek di histori-nya. Jika tidak ada, bisa minta bantu upline untuk reset PIN dengan cara: RESET.IDAGEN.PINUPLINE# Contoh: RESET.AE13245.4321#",
+    "otomax": "Maaf, untuk PIN bisa dicek di SMS sukses awal pendaftarannya ya kak, atau jika pernah transaksi via SMS/WA center bisa dicek di histori-nya. Jika tidak ada, bisa minta bantu upline untuk reset PIN dengan cara: RESET.IDAGEN.PINUPLINE# Contoh: RESET.AE13245.4321#",
+    "urut": 84
+  },
+  {
+    "key": "tambah_nomor",
+    "kategori": "PIN, nomor, dan akun",
+    "judul": "format tambah nomor HP",
+    "alias": [],
+    "tg": "TAMBAH NOMOR HP = CONTOH: PARALEL*SMS*08123456789*4568",
+    "otomax": "TAMBAH NOMOR HP = CONTOH: PARALEL*SMS*08123456789*4568",
+    "urut": 85
+  },
+  {
+    "key": "hapus_nomor",
+    "kategori": "PIN, nomor, dan akun",
+    "judul": "format hapus nomor HP",
+    "alias": [],
+    "tg": "HAPUS NOMOR HP = CONTOH: HAPUS*SMS*08123456789*4568",
+    "otomax": "HAPUS NOMOR HP = CONTOH: HAPUS*SMS*08123456789*4568",
+    "urut": 86
+  },
+  {
+    "key": "ganti_nomor",
+    "kategori": "PIN, nomor, dan akun",
+    "judul": "urutan ganti nomor: tambah dulu, lalu hapus yang lama",
+    "alias": [],
+    "tg": "Silakan tambah nomor terlebih dahulu dengan format\n\nTAMBAH NOMOR HP TERLEBIH DAHULU\nCONTOH: PARALEL*SMS*08123456789*4568\n\nkirim ke menu pesan pada aplikasi.\nJika sudah, silakan hapus nomor lama dengan format :\n\nHAPUS NOMOR HP\nCONTOH: HAPUS*SMS*08123456789*4568 kirim ke menu pesan pada aplikasi ya kak.\n{ttd}",
+    "otomax": "Silakan tambah nomor terlebih dahulu dengan format TAMBAH NOMOR HP TERLEBIH DAHULU CONTOH: PARALEL*SMS*08123456789*4568 kirim ke menu pesan pada aplikasi. Jika sudah, silakan hapus nomor lama dengan format : HAPUS NOMOR HP CONTOH: HAPUS*SMS*08123456789*4568 kirim ke menu pesan pada aplikasi ya kak. {ttd}",
+    "urut": 87
+  },
+  {
+    "key": "paralel",
+    "kategori": "PIN, nomor, dan akun",
+    "judul": "format paralel Telegram dan batas 2 nomor",
+    "alias": [],
+    "tg": "Silakan gunakan format: Offym*628xxxxxx@aemitra.wa*pin\n\nNB: 1 akun max 2 nomor, jadi jika sudah 2 nomor tidak bisa paralel telegram dengan keterangan maksimal. Kakak bisa hapus dulu 1 nomor, caranya HAPUS NOMOR HP = CONTOH: HAPUS*SMS*08123456789*4568 lalu tambahkan kembali id telegramnya:\nTAMBAH#TELEGRAM#262279294#PIN\nContoh: TAMBAH#TELEGRAM#256565294#56565\nKirim ke menu pesan pada aplikasi atau kirim ke SMS center ya ka.",
+    "otomax": "Silakan gunakan format: Offym*628xxxxxx@aemitra.wa*pin NB: 1 akun max 2 nomor, jadi jika sudah 2 nomor tidak bisa paralel telegram dengan keterangan maksimal. Kakak bisa hapus dulu 1 nomor, caranya HAPUS NOMOR HP = CONTOH: HAPUS*SMS*08123456789*4568 lalu tambahkan kembali id telegramnya: TAMBAH#TELEGRAM#262279294#PIN Contoh: TAMBAH#TELEGRAM#256565294#56565 Kirim ke menu pesan pada aplikasi atau kirim ke SMS center ya ka.",
+    "urut": 88
+  },
+  {
+    "key": "validasi",
+    "kategori": "PIN, nomor, dan akun",
+    "judul": "syarat kirim SMS validasi",
+    "alias": [],
+    "tg": "Pastikan kirim SMS dari nomor terdaftar ya ka, pastikan juga nomor terdaftar digunakan di HP untuk login, dan pastikan nomor terdaftarnya ada sisa pulsanya ya ka untuk kirim SMS validasi. Bisa dicoba kirim SMS validasinya ke nomor center yang lain ya ka.\n{ttd}",
+    "otomax": "Pastikan kirim SMS dari nomor terdaftar ya ka, pastikan juga nomor terdaftar digunakan di HP untuk login, dan pastikan nomor terdaftarnya ada sisa pulsanya ya ka untuk kirim SMS validasi. Bisa dicoba kirim SMS validasinya ke nomor center yang lain ya ka. {ttd}",
+    "urut": 89
+  },
+  {
+    "key": "validasi_stok",
+    "kategori": "PIN, nomor, dan akun",
+    "judul": "kalau validasi tidak dibalas, ketik STOK dulu",
+    "alias": [],
+    "tg": "Jika masih tidak ada respon, silakan ketik STOK terlebih dahulu. Kemudian jika sudah ada reply, silakan kirim ulang pesan teks validasinya kak.\n{ttd}",
+    "otomax": "Jika masih tidak ada respon, silakan ketik STOK terlebih dahulu. Kemudian jika sudah ada reply, silakan kirim ulang pesan teks validasinya kak. {ttd}",
+    "urut": 90
+  },
+  {
+    "key": "id_agen",
+    "kategori": "PIN, nomor, dan akun",
+    "judul": "cara cek ID Agen (ketik STOK)",
+    "alias": [],
+    "tg": "Untuk cek ID Agen silakan gunakan cara ketik STOK kirim ke center, dan kirim menggunakan nomor terdaftar kak. Nanti akan ada reply dan di reply tersebut sudah tercantum ID Agen anda beserta sisa saldo.\n{ttd}",
+    "otomax": "Untuk cek ID Agen silakan gunakan cara ketik STOK kirim ke center, dan kirim menggunakan nomor terdaftar kak. Nanti akan ada reply dan di reply tersebut sudah tercantum ID Agen anda beserta sisa saldo. {ttd}",
+    "urut": 91
+  },
+  {
+    "key": "terhapus",
+    "kategori": "PIN, nomor, dan akun",
+    "judul": "ID Agen tidak terdaftar, akun terhapus setelah 3 bulan",
+    "alias": [],
+    "tg": "Baik kak, untuk ID Agen kami cek tidak terdaftar di sistem. Untuk akun akan terhapus sistem jika sudah melebihi batas waktu yang ditentukan selama 3 bulan.\n{ttd}",
+    "otomax": "Baik kak, untuk ID Agen kami cek tidak terdaftar di sistem. Untuk akun akan terhapus sistem jika sudah melebihi batas waktu yang ditentukan selama 3 bulan. {ttd}",
+    "urut": 92
+  },
+  {
+    "key": "login",
+    "kategori": "PIN, nomor, dan akun",
+    "judul": "belum bisa login aplikasi",
+    "alias": [
+      "a"
+    ],
+    "tg": "Maaf, jika belum bisa login aplikasi, sementara transaksi bisa melalui SMS/WhatsApp. Aplikasinya bisa dicoba secara berkala di lain waktu.\n{ttd}",
+    "otomax": "Maaf, jika belum bisa login aplikasi, sementara transaksi bisa melalui SMS/WhatsApp. Aplikasinya bisa dicoba secara berkala di lain waktu. {ttd}",
+    "urut": 93
+  },
+  {
+    "key": "install_ulang",
+    "kategori": "PIN, nomor, dan akun",
+    "judul": "hapus lalu download ulang aplikasi",
+    "alias": [],
+    "tg": "Bantu hapus kemudian download ulang kak.\nhttps://play.google.com/store/apps/details?id=com.otoreport.aemitraapp2",
+    "otomax": "Bantu hapus kemudian download ulang kak. https://play.google.com/store/apps/details?id=com.otoreport.aemitraapp2",
+    "urut": 94
+  },
+  {
+    "key": "decoder",
+    "kategori": "PIN, nomor, dan akun",
+    "judul": "scan ulang decoder",
+    "alias": [],
+    "tg": "Silakan scan ulang decoder-nya kak, untuk tutorial scan-nya silakan bisa cek di YouTube ya kakak.\n{ttd}",
+    "otomax": "Silakan scan ulang decoder-nya kak, untuk tutorial scan-nya silakan bisa cek di YouTube ya kakak. {ttd}",
+    "urut": 95
+  },
+  {
+    "key": "form_mitra",
+    "kategori": "PIN, nomor, dan akun",
+    "judul": "formulir data mitra",
+    "alias": [],
+    "tg": "Data Mitra:\nNama Pemilik:\nNama Agen:\nID Agen:\nAlamat Lengkap:\nPin:\nSisa Saldo:\nNo HP Lama:\nNo HP Baru:\n5 Nomor Terakhir diisi:",
+    "otomax": "Data Mitra -- Nama Pemilik: / Nama Agen: / ID Agen: / Alamat Lengkap: / Pin: / Sisa Saldo: / No HP Lama: / No HP Baru: / 5 Nomor Terakhir diisi:",
+    "urut": 96
+  },
+  {
+    "key": "form_blokir",
+    "kategori": "PIN, nomor, dan akun",
+    "judul": "formulir akun terblokir",
+    "alias": [],
+    "tg": "ID AGEN:\nNo terdaftar:\nSaldo tersisa:\nTgl terblokir:\nAlamat terdaftar:\nAlasan Terblokir:",
+    "otomax": "ID AGEN: / No terdaftar: / Saldo tersisa: / Tgl terblokir: / Alamat terdaftar: / Alasan Terblokir:",
+    "urut": 97
+  },
+  {
+    "key": "pubg",
+    "kategori": "Format produk",
+    "judul": "format transaksi PUBG",
+    "alias": [],
+    "tg": "Parsing: Kode.ID PUBG.Pin\nContoh: PUBG35.12345678901.1234\n\nCara mendapatkan ID PUBG: Nomor transaksi adalah id (10-11 digit berupa angka) yang ada di profil akun PUBG pelanggan.",
+    "otomax": "Parsing: Kode.ID PUBG.Pin Contoh: PUBG35.12345678901.1234 Cara mendapatkan ID PUBG: Nomor transaksi adalah id (10-11 digit berupa angka) yang ada di profil akun PUBG pelanggan.",
+    "urut": 98
+  },
+  {
+    "key": "cek_pln",
+    "kategori": "Format produk",
+    "judul": "format cek tagihan PLN",
+    "alias": [],
+    "tg": "CEKPLD.IDPEL.PIN => Untuk biaya admin 2.500\nCEKPLN.IDPEL.PIN => Untuk biaya admin 3.000\n\nSilakan join channel Telegram untuk info AEMITRA terkini: https://t.me/aemitrainfo",
+    "otomax": "CEKPLD.IDPEL.PIN => Untuk biaya admin 2.500 | CEKPLN.IDPEL.PIN => Untuk biaya admin 3.000 | Silakan join channel Telegram untuk info AEMITRA terkini: https://t.me/aemitrainfo",
+    "urut": 99
+  },
+  {
+    "key": "bayar_pln",
+    "kategori": "Format produk",
+    "judul": "format bayar tagihan PLN",
+    "alias": [],
+    "tg": "BYRPLD.IDPEL.PIN => Untuk biaya admin 2.500\nBYRPLN.IDPEL.PIN => Untuk biaya admin 3.000\n\nSilakan join channel Telegram untuk info AEMITRA terkini: https://t.me/aemitrainfo",
+    "otomax": "BYRPLD.IDPEL.PIN => Untuk biaya admin 2.500 | BYRPLN.IDPEL.PIN => Untuk biaya admin 3.000 | Silakan join channel Telegram untuk info AEMITRA terkini: https://t.me/aemitrainfo",
+    "urut": 100
+  },
+  {
+    "key": "reg",
+    "kategori": "Format produk",
+    "judul": "format daftar downline",
+    "alias": [],
+    "tg": "REG.NAMA.KEC.NOHP\nKirim ke marketing kami +62 877-3900-0003",
+    "otomax": "REG.NAMA.KEC.NOHP Kirim ke marketing kami +62 877-3900-0003",
+    "urut": 101
+  },
+  {
+    "key": "reg_selisih",
+    "kategori": "Format produk",
+    "judul": "format daftar downline dengan selisih harga",
+    "alias": [],
+    "tg": "REG.NAMA.KEC.NOHP.SELISIH\nContoh: REG.ADITYA PUTRA.JEMBER.082232254xxx.25\n\n* Markup/Selisih adalah selisih harga anda (upline) dengan downline/mitra (orang yang didaftarkan), yang nantinya akan masuk sebagai komisi dan bisa dicairkan menjadi saldo. Terima kasih.",
+    "otomax": "REG.NAMA.KEC.NOHP.SELISIH Contoh: REG.ADITYA PUTRA.JEMBER.082232254xxx.25 * Markup/Selisih adalah selisih harga anda (upline) dengan downline/mitra (orang yang didaftarkan), yang nantinya akan masuk sebagai komisi dan bisa dicairkan menjadi saldo. Terima kasih.",
+    "urut": 102
+  },
+  {
+    "key": "grab",
+    "kategori": "Format produk",
+    "judul": "cara redeem Grab Driver",
+    "alias": [],
+    "tg": "Cara Redeem Grab Driver:\n1. Buka aplikasi Grab Driver.\n2. Pilih menu Dompet GrabPay.\n3. Pilih Dompet Kredit.\n4. Pilih Isi ulang dengan PIN (SN).\n5. Masukkan PIN.",
+    "otomax": "Cara Redeem Grab Driver: 1. Buka aplikasi Grab Driver. 2. Pilih menu Dompet GrabPay. 3. Pilih Dompet Kredit. 4. Pilih Isi ulang dengan PIN (SN). 5. Masukkan PIN.",
+    "urut": 103
+  },
+  {
+    "key": "etoll",
+    "kategori": "Format produk",
+    "judul": "cara update saldo e-Toll di ATM Mandiri",
+    "alias": [],
+    "tg": "Cara melakukan UPDATE SALDO melalui ATM Mandiri bertanda/memiliki tab e-money:\n1. Tekan tombol ENTER (warna hijau).\n2. Pilih menu UPDATE SALDO.\n3. Letakkan e-Toll Card pada reader (bukan dimasukkan ke dalam ATM).\n4. Pilih update saldo.\n5. Transaksi berhasil, kertas struk keluar, dan saldo e-Toll Card anda bertambah sesuai nominal pengisian.",
+    "otomax": "Cara melakukan UPDATE SALDO melalui ATM Mandiri bertanda/memiliki tab e-money: 1. Tekan tombol ENTER (warna hijau). 2. Pilih menu UPDATE SALDO. 3. Letakkan e-Toll Card pada reader (bukan dimasukkan ke dalam ATM). 4. Pilih update saldo. 5. Transaksi berhasil, kertas struk keluar, dan saldo e-Toll Card anda bertambah sesuai nominal pengisian.",
+    "urut": 104
+  },
+  {
+    "key": "kode_produk",
+    "kategori": "Format produk",
+    "judul": "tautan daftar kode produk",
+    "alias": [],
+    "tg": "Rincian produk dan kode produk yang tersedia bisa cek di link berikut ka:\nhttps://tinyurl.com/yau6wdu5",
+    "otomax": "Rincian produk dan kode produk yang tersedia bisa cek di link berikut ka: https://tinyurl.com/yau6wdu5",
+    "urut": 105
+  },
+  {
+    "key": "poin",
+    "kategori": "Poin dan komisi",
+    "judul": "cara menukar poin jadi saldo",
+    "alias": [],
+    "tg": "Untuk POIN didapat dari transaksi masing-masing mitra, dan untuk POIN didapat dari produk tertentu. Poin tersebut dikonversikan ke saldo.\n1 poin = 5 rupiah saldo\nMinimal tukar poin jadi saldo yaitu 100 poin\n\nUntuk mengkonversikan poin menjadi saldo bisa langsung di aplikasinya ya, pada menu akun pilih Poin lalu pilih Tukar Poin.",
+    "otomax": "Untuk POIN didapat dari transaksi masing-masing mitra, dan untuk POIN didapat dari produk tertentu. Poin tersebut dikonversikan ke saldo. 1 poin = 5 rupiah saldo. Minimal tukar poin jadi saldo yaitu 100 poin. Untuk mengkonversikan poin menjadi saldo bisa langsung di aplikasinya ya, pada menu akun pilih Poin lalu pilih Tukar Poin.",
+    "urut": 106
+  },
+  {
+    "key": "komisi",
+    "kategori": "Poin dan komisi",
+    "judul": "cara mencairkan komisi (tiap tanggal 01)",
+    "alias": [],
+    "tg": "Ketik: cair, kirim ke center transaksi anda. Namun untuk pencairan komisi hanya bisa dilakukan per tanggal 01 awal bulan saja. Terima kasih.\nhttps://t.me/aemitrainfo/5592",
+    "otomax": "Ketik: cair, kirim ke center transaksi anda. Namun untuk pencairan komisi hanya bisa dilakukan per tanggal 01 awal bulan saja. Terima kasih. https://t.me/aemitrainfo/5592",
+    "urut": 107
+  },
+  {
+    "key": "komisi_tetap",
+    "kategori": "Poin dan komisi",
+    "judul": "format pencairan komisi tidak berubah",
+    "alias": [],
+    "tg": "Mohon maaf, untuk format pencairan komisi tidak berubah. Hanya saja pencairan komisi bisa dilakukan pada tanggal 01 awal bulan saja. Terima kasih.\nhttps://t.me/aemitrainfo/5592",
+    "otomax": "Mohon maaf, untuk format pencairan komisi tidak berubah. Hanya saja pencairan komisi bisa dilakukan pada tanggal 01 awal bulan saja. Terima kasih. https://t.me/aemitrainfo/5592",
+    "urut": 108
+  },
+  {
+    "key": "kontak",
+    "kategori": "Kontak dan informasi",
+    "judul": "daftar kontak resmi, termasuk WhatsApp komplain",
+    "alias": [],
+    "tg": "✅ KOMPLAIN TRANSAKSI\nklik t.me/aemitracso\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n✅ KOMPLAIN DEPOSIT\nklik t.me/aedeposit\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n✅ CHANNEL INFORMASI TELEGRAM\nhttps://t.me/aemitrainfo\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n✅ SALURAN INFORMASI WHATSAPP\nhttps://whatsapp.com/channel/0029VbDpG2OGufJ1FPwjAH12\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n🍎 WEB OFFICIAL / PANDUAN\nklik www.aemitra.co.id\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n💬 KOMPLAIN WHATSAPP\nwa.me/628999999475",
+    "otomax": "CS Transaksi: t.me/aemitracso | CS Deposit: t.me/aedeposit | Channel Telegram: https://t.me/aemitrainfo | Saluran WA: https://whatsapp.com/channel/0029VbDpG2OGufJ1FPwjAH12 | Web: www.aemitra.co.id | WA CS: wa.me/628999999475",
+    "urut": 109
+  },
+  {
+    "key": "kontak_telegram",
+    "kategori": "Kontak dan informasi",
+    "judul": "pengingat kontak resmi Telegram dan web",
+    "alias": [
+      "55"
+    ],
+    "tg": "Kami ingatkan kembali, kontak layanan Telegram kami hanya di bawah ini:\n\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n✅ KOMPLAIN TRANSAKSI\nklik t.me/aemitracso\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n✅ KOMPLAIN DEPOSIT\nklik t.me/aedeposit\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n✅ CHANNEL INFORMASI\nklik t.me/aemitrainfo\n▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n🍎 WEB OFFICIAL / PANDUAN\nklik www.aemitra.co.id",
+    "otomax": "Kami ingatkan kembali, kontak layanan Telegram kami hanya di bawah ini: ✅ KOMPLAIN TRANSAKSI klik t.me/aemitracso ✅ KOMPLAIN DEPOSIT klik t.me/aedeposit ✅ CHANNEL INFORMASI klik t.me/aemitrainfo 🍎 WEB OFFICIAL / PANDUAN klik www.aemitra.co.id",
+    "urut": 110
+  },
+  {
+    "key": "nomor_cs",
+    "kategori": "Kontak dan informasi",
+    "judul": "nomor layanan chat Telegram CS, waspada CS palsu",
+    "alias": [],
+    "tg": "NOMOR LAYANAN CHAT TELEGRAM\nCS KOMPLAIN: +6285311115712 (Chat Only)\nCS DEPOSIT: +6285311111649 (Chat Only)\n\nSimpan di kontak anda dulu. Hubungi CS hanya melalui kontak anda. Jangan pernah mencari ID CS melalui pencarian Telegram, hati-hati CS palsu.",
+    "otomax": "NOMOR LAYANAN CHAT TELEGRAM: CS KOMPLAIN: +6285311115712 (Chat Only), CS DEPOSIT: +6285311111649 (Chat Only). Simpan di kontak anda dulu. Hubungi CS hanya melalui kontak anda. Jangan pernah mencari ID CS melalui pencarian Telegram, hati-hati CS palsu.",
+    "urut": 111
+  },
+  {
+    "key": "wa_center",
+    "kategori": "Kontak dan informasi",
+    "judul": "WhatsApp center (nomor pertama)",
+    "alias": [],
+    "tg": "...::: WHATSAPP CENTER AEMITRA :::...\n✅ https://wa.me/6285311115235 LANCAR ✅",
+    "otomax": "...::: WHATSAPP CENTER AEMITRA :::... ✅ https://wa.me/6285311115235 LANCAR ✅",
+    "urut": 112
+  },
+  {
+    "key": "wa_center2",
+    "kategori": "Kontak dan informasi",
+    "judul": "WhatsApp center (nomor kedua)",
+    "alias": [],
+    "tg": "...::: WHATSAPP CENTER AEMITRA :::...\n✅ https://wa.me/6285711111649 LANCAR ✅",
+    "otomax": "...::: WHATSAPP CENTER AEMITRA :::... ✅ https://wa.me/6285711111649 LANCAR ✅",
+    "urut": 113
+  },
+  {
+    "key": "sms",
+    "kategori": "Kontak dan informasi",
+    "judul": "nomor SMS center",
+    "alias": [],
+    "tg": "♻️ SMS CENTER ♻️\n\n🎯 TELKOMSEL\n085311115395\n085311115398\n085311115712\n085311115713\n085311115413\n085311115423\n085311115235\n085311115237\n\n🎯 INDOSAT\n081559733334\n081559733335\n081511115331\n081511115334\n081511116334",
+    "otomax": "♻️ SMS CENTER ♻️ 🎯 TELKOMSEL 085311115395, 085311115398, 085311115712, 085311115713, 085311115413, 085311115423, 085311115235, 085311115237 🎯 INDOSAT 081559733334, 081559733335, 081511115331, 081511115334, 081511116334",
+    "urut": 114
+  },
+  {
+    "key": "call_center",
+    "kategori": "Kontak dan informasi",
+    "judul": "call center tiap operator dan PLN",
+    "alias": [],
+    "tg": "Telkomsel = info call 155 / 188, Twitter @Telkomsel\nXL = info call chat, Twitter @myXLCare\nAXIS = info call 838, Twitter @ask_AXIS\nIndosat = info call 185, Twitter @IndosatCare\nThree = info call 123, Twitter @triindonesia (https://tri.co.id/)\nSmartfren = info call 08811223344 / 888, Twitter @smartfrencare\nPLN = info call 123, Twitter @pln_123",
+    "otomax": "Telkomsel = info call 155 / 188, Twitter @Telkomsel | XL = info call chat, Twitter @myXLCare | AXIS = info call 838, Twitter @ask_AXIS | Indosat = info call 185, Twitter @IndosatCare | Three = info call 123, Twitter @triindonesia (https://tri.co.id/) | Smartfren = info call 08811223344 / 888, Twitter @smartfrencare | PLN = info call 123, Twitter @pln_123",
+    "urut": 115
+  },
+  {
+    "key": "region",
+    "kategori": "Kontak dan informasi",
+    "judul": "agen region Jember dan sekitarnya, komplain ke WhatsApp CS",
+    "alias": [],
+    "tg": "Maaf, terkait Agen Region (JEMBER, BONDOWOSO, LUMAJANG, SITUBONDO, PROBOLINGGO), bisa langsung komplain ke CS WhatsApp 085210000036",
+    "otomax": "Maaf, terkait Agen Region (JEMBER, BONDOWOSO, LUMAJANG, SITUBONDO, PROBOLINGGO), bisa langsung komplain ke CS WhatsApp 085210000036",
+    "urut": 116
+  },
+  {
+    "key": "channel",
+    "kategori": "Kontak dan informasi",
+    "judul": "ajakan gabung channel Telegram info",
+    "alias": [],
+    "tg": "Untuk informasi terupdate seputar produk dan info AEMITRA terkini, silakan gabung ke channel resmi kami:\n\n📢 SALURAN WHATSAPP:\nhttps://whatsapp.com/channel/0029VbDpG2OGufJ1FPwjAH12\n\n📢 CHANNEL TELEGRAM:\nhttps://t.me/aemitrainfo",
+    "otomax": "Untuk info terupdate AEMITRA silakan gabung: Saluran WA: https://whatsapp.com/channel/0029VbDpG2OGufJ1FPwjAH12 | Channel Telegram: https://t.me/aemitrainfo",
+    "urut": 117
+  },
+  {
+    "key": "aplikasi",
+    "kategori": "Kontak dan informasi",
+    "judul": "tautan aplikasi AEMITRA",
+    "alias": [],
+    "tg": "Link aplikasi AEMITRA:\nhttps://play.google.com/store/apps/details?id=com.otoreport.aemitrao",
+    "otomax": "Link aplikasi AEMITRA: https://play.google.com/store/apps/details?id=com.otoreport.aemitrao",
+    "urut": 118
+  },
+  {
+    "key": "daftar",
+    "kategori": "Kontak dan informasi",
+    "judul": "cara pendaftaran mandiri",
+    "alias": [
+      "25"
+    ],
+    "tg": "Pendaftaran bisa dilakukan secara langsung / MANDIRI.\nDownload aplikasi di Play Store\nhttps://play.google.com/store/search?q=aemitra&c=apps\n\nTekan Menu Daftar\n\nMasukkan kode sales\n\nNB: KODE SALES bisa browsing di Google dengan kata kunci \"KODE SALES AEMITRA\"",
+    "otomax": "Pendaftaran bisa dilakukan secara langsung / MANDIRI. 1. Download aplikasi di Play Store https://play.google.com/store/search?q=aemitra&c=apps 2. Tekan Menu Daftar. 3. Masukkan kode sales. NB: KODE SALES bisa browsing di Google dengan kata kunci \"KODE SALES AEMITRA\"",
+    "urut": 119
+  },
+  {
+    "key": "alih_sms",
+    "kategori": "Kontak dan informasi",
+    "judul": "alihkan sementara ke SMS center",
+    "alias": [],
+    "tg": "Maaf, bantu alihkan ke SMS center untuk sementara waktu kak. WA center sedang kita bantu cek.\n{ttd}",
+    "otomax": "Maaf, bantu alihkan ke SMS center untuk sementara waktu kak. WA center sedang kita bantu cek. {ttd}",
+    "urut": 120
+  },
+  {
+    "key": "alih_aplikasi",
+    "kategori": "Kontak dan informasi",
+    "judul": "alihkan transaksi sementara ke aplikasi",
+    "alias": [],
+    "tg": "Maaf, transaksi silakan alihkan via aplikasi dulu, untuk WA center sedang ada kendala. Kami info jika sudah selesai ya ka.\n{ttd}",
+    "otomax": "Maaf, transaksi silakan alihkan via aplikasi dulu, untuk WA center sedang ada kendala. Kami info jika sudah selesai ya ka. {ttd}",
+    "urut": 121
+  },
+  {
+    "key": "telegram_tutup",
+    "kategori": "Kontak dan informasi",
+    "judul": "transaksi lewat Telegram ditutup, komplain tetap bisa",
+    "alias": [],
+    "tg": "Maaf, hanya untuk transaksi Telegram yang resmi kami tutup. Untuk komplain via Telegram masih berlaku. Hal tersebut kami lakukan untuk peningkatan pengamanan akun anda. Terima kasih.\nhttps://t.me/aemitrainfo/5356",
+    "otomax": "Maaf, hanya untuk transaksi Telegram yang resmi kami tutup. Untuk komplain via Telegram masih berlaku. Hal tersebut kami lakukan untuk peningkatan pengamanan akun anda. Terima kasih. https://t.me/aemitrainfo/5356",
+    "urut": 122
+  },
+  {
+    "key": "harga_naik",
+    "kategori": "Kontak dan informasi",
+    "judul": "harga naik mengikuti provider",
+    "alias": [],
+    "tg": "Maaf, memang kenaikan dari provider yang bersangkutan. Jika turun juga akan kami turunkan, kami hanya mengikuti sesuai pasaran operator. Terima kasih.\n{ttd}",
+    "otomax": "Maaf, memang kenaikan dari provider yang bersangkutan. Jika turun juga akan kami turunkan, kami hanya mengikuti sesuai pasaran operator. Terima kasih. {ttd}",
+    "urut": 123
+  },
+  {
+    "key": "close",
+    "kategori": "Kontak dan informasi",
+    "judul": "info produk Telkomsel ditutup sementara",
+    "alias": [
+      "q"
+    ],
+    "tg": "Telkomsel ALL Produk izin close Bosku ❌\nTidak stabil lagi 🙏\nhttps://t.me/aemitrainfo/20237",
+    "otomax": "Telkomsel ALL Produk izin close Bosku ❌ Tidak stabil lagi 🙏 https://t.me/aemitrainfo/20237",
+    "urut": 124
+  },
+  {
+    "key": "normal",
+    "kategori": "Kontak dan informasi",
+    "judul": "kalau sudah normal akan diinfokan lagi",
+    "alias": [
+      "q1"
+    ],
+    "tg": "Jika normal kita bantu info kembali, tekan link --> https://t.me/aemitrainfo",
+    "otomax": "Jika normal kita bantu info kembali, tekan link --> https://t.me/aemitrainfo",
+    "urut": 125
+  },
+  {
+    "key": "info",
+    "kategori": "Kontak dan informasi",
+    "judul": "ajakan gabung channel resmi (WhatsApp dan Telegram)",
+    "alias": [],
+    "tg": "Untuk informasi terupdate seputar produk dan info AEMITRA terkini, silakan gabung ke channel resmi kami:\n\n📢 SALURAN WHATSAPP:\nhttps://whatsapp.com/channel/0029VbDpG2OGufJ1FPwjAH12\n\n📢 CHANNEL TELEGRAM:\nhttps://t.me/aemitrainfo",
+    "otomax": "Untuk info terupdate AEMITRA silakan gabung: Saluran WA: https://whatsapp.com/channel/0029VbDpG2OGufJ1FPwjAH12 | Channel Telegram: https://t.me/aemitrainfo",
+    "urut": 126
+  },
+  {
+    "key": "channel_wa",
+    "kategori": "Kontak dan informasi",
+    "judul": "ajakan ikut Saluran WhatsApp resmi untuk info promo dan gangguan",
+    "alias": [],
+    "tg": "Untuk update info promo dan gangguan produk terkini, silakan ikuti Saluran WhatsApp resmi AEMITRA:\nhttps://whatsapp.com/channel/0029VbDpG2OGufJ1FPwjAH12",
+    "otomax": "Saluran WhatsApp resmi AEMITRA: https://whatsapp.com/channel/0029VbDpG2OGufJ1FPwjAH12",
+    "urut": 127
+  },
+  {
+    "key": "penipuan",
+    "kategori": "Keamanan",
+    "judul": "peringatan penipuan lewat telepon soal Telegram",
+    "alias": [],
+    "tg": "* PENTING! PENTING! PENTING! *\nSemua penelpon dari nomor manapun yang membahas tentang Telegram ABAIKAN!! Itu jelas PENIPU, jangan mencoba-coba untuk dilayani TITIK!!! Jangan menyebutkan kode yang didapat dari Telegram dengan segala macam alasan.",
+    "otomax": "* PENTING! PENTING! PENTING! * Semua penelpon dari nomor manapun yang membahas tentang Telegram ABAIKAN!! Itu jelas PENIPU, jangan mencoba-coba untuk dilayani TITIK!!! Jangan menyebutkan kode yang didapat dari Telegram dengan segala macam alasan.",
+    "urut": 128
+  },
+  {
+    "key": "tidak_pernah",
+    "kategori": "Keamanan",
+    "judul": "hal yang tidak pernah diminta AEMITRA",
+    "alias": [],
+    "tg": "Kami tekankan kembali bahwa dari pihak AEMITRA TIDAK PERNAH untuk:\n1. Menelpon mitra-mitra kami\n2. Meminta transfer ulang deposit\n3. Meminta kode OTP maupun kode transaksi\n4. Meminta paralel nomor transaksi baru\n5. Meminta aktivasi apapun",
+    "otomax": "Kami tekankan kembali bahwa dari pihak AEMITRA TIDAK PERNAH untuk: 1. Menelpon mitra-mitra kami 2. Meminta transfer ulang deposit 3. Meminta kode OTP maupun kode transaksi 4. Meminta paralel nomor transaksi baru 5. Meminta aktivasi apapun",
+    "urut": 129
+  },
+  {
+    "key": "domino",
+    "kategori": "Lain-lain",
+    "judul": "penawaran chip SANJI RELOAD",
+    "alias": [
+      "6"
+    ],
+    "tg": "HAI Ka salam kenal.\n\nkami dari SANJI RELOAD\n\nmau nawarin ini nih. mumpung murmer\n\nTO UP GHGGS DOMINO HDI\n\n🍒 HD1000 Coin kuning HDI - bukan ungu 1B 55,000\n\n🍒 HD2000 Coin kuning HDI - bukan ungu 2B 110,000\n\n🍒 HD3000 Coin kuning HDI - bukan ungu 3B 150,000\n\n🍒 HD4000 Coin kuning HDI - bukan ungu 4B 200,000\n\n🍒 HD5000 Coin kuning HDI - bukan ungu 5B 250.000\n\n🍒 HD10000 Coin kuning HDI - bukan ungu 10B 550,000",
+    "otomax": "HAI Ka salam kenal. kami dari SANJI RELOAD mau nawarin ini nih. mumpung murmer TO UP GHGGS DOMINO HDI 🍒 HD1000 Coin kuning HDI - bukan ungu 1B 55,000 🍒 HD2000 Coin kuning HDI - bukan ungu 2B 110,000 🍒 HD3000 Coin kuning HDI - bukan ungu 3B 150,000 🍒 HD4000 Coin kuning HDI - bukan ungu 4B 200,000 🍒 HD5000 Coin kuning HDI - bukan ungu 5B 250.000 🍒 HD10000 Coin kuning HDI - bukan ungu 10B 550,000",
+    "urut": 130
+  },
+  {
+    "key": "ass",
+    "kategori": "Salam",
+    "judul": "salam pembuka (huruf Arab)",
+    "alias": [
+      "as"
+    ],
+    "tg": "ٱلسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ ٱللَّٰهِ وَبَرَكَاتُهُ",
+    "otomax": "ٱلسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ ٱللَّٰهِ وَبَرَكَاتُهُ",
+    "urut": 131
+  },
+  {
+    "key": "was",
+    "kategori": "Salam",
+    "judul": "jawaban salam (huruf Arab)",
+    "alias": [
+      "wass"
+    ],
+    "tg": "وَعَلَيْكُمُ السَّلاَمُ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ",
+    "otomax": "وَعَلَيْكُمُ السَّلاَمُ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ",
+    "urut": 132
+  }
+]
